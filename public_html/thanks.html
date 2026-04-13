@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Спасибо за заявку! Мы свяжемся с вами в ближайшее время">
+    <title>Спасибо за заявку - РА Меркурий</title>
+    
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="fonts/fonts.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body class="thanks-page">
+    <!-- ==================== ШАПКА (упрощённая) ==================== -->
+    <header class="header header--simple">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo">
+                <img src="images/лого1.png" alt="РА Меркурий - логотип">
+            </a>
+            
+            <div class="header__contacts">
+                <a href="tel:+78432112202" class="header__phone">+7 (843) 211-22-02</a>
+                <a href="mailto:media-mteh@yandex.ru" class="header__email">media-mteh@yandex.ru</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== ОСНОВНОЙ КОНТЕНТ ==================== -->
+    <main class="thanks-main">
+        <div class="container">
+            <div class="thanks-content">
+                <!-- Иконка успеха -->
+                <div class="thanks-icon">
+                    <svg viewBox="0 0 100 100" class="thanks-icon__svg">
+                        <circle cx="50" cy="50" r="45" fill="#28a745" opacity="0.2"/>
+                        <circle cx="50" cy="50" r="40" fill="#28a745"/>
+                        <path d="M30 50 L45 65 L70 35" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="thanks-title">Спасибо за заявку!</h1>
+                
+                <!-- Текст -->
+                <p class="thanks-text">
+                    Мы получили ваш запрос и свяжемся с вами в течение <strong>1 часа</strong> в рабочее время.
+                </p>
+
+                <!-- Дополнительная информация -->
+                <div class="thanks-info">
+                    <div class="thanks-info__item">
+                        <span class="thanks-info__icon">📞</span>
+                        <span>Или позвоните нам: <a href="tel:+78432112202">+7 (843) 211-22-02</a></span>
+                    </div>
+                    <div class="thanks-info__item">
+                        <span class="thanks-info__icon">✉</span>
+                        <span>Напишите нам: <a href="mailto:media-mteh@yandex.ru">media-mteh@yandex.ru</a></span>
+                    </div>
+                    <div class="thanks-info__item">
+                        <span class="thanks-info__icon">🕐</span>
+                        <span>Режим работы: Пн-Пт 9:00 - 18:00</span>
+                    </div>
+                </div>
+
+                <!-- Кнопки действий -->
+                <div class="thanks-buttons">
+                    <a href="index.html" class="btn btn--primary">Вернуться на главную</a>
+                    <a href="services.html" class="btn btn--secondary">Посмотреть услуги</a>
+                </div>
+
+                <!-- Таймер обратного отсчёта -->
+                <div class="thanks-timer">
+                    <p>Автоматический переход через <span id="countdown">5</span> сек...</p>
+                    <div class="thanks-timer__progress">
+                        <div class="thanks-timer__bar" id="timerBar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== ПОДВАЛ (упрощённый) ==================== -->
+    <footer class="footer footer--simple">
+        <div class="container">
+            <div class="footer__copyright">
+                <p>&copy; 2024 РА Меркурий. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // === ТАЙМЕР ОБРАТНОГО ОТСЧЁТА ===
+        let seconds = 5;
+        const countdownEl = document.getElementById('countdown');
+        const timerBar = document.getElementById('timerBar');
+        const totalTime = 5;
+
+        const countdownInterval = setInterval(() => {
+            seconds--;
+            if (countdownEl) {
+                countdownEl.textContent = seconds;
+            }
+            
+            // Обновляем прогресс-бар
+            if (timerBar) {
+                const progress = ((totalTime - seconds) / totalTime) * 100;
+                timerBar.style.width = progress + '%';
+            }
+
+            if (seconds <= 0) {
+                clearInterval(countdownInterval);
+                window.location.href = 'index.html';
+            }
+        }, 1000);
+
+        // === Остановка таймера при уходе со страницы ===
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                clearInterval(countdownInterval);
+            }
+        });
+    </script>
+</body>
+</html>
