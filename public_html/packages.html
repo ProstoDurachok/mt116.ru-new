@@ -1,551 +1,1097 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Готовые микс-пакеты рекламы под ключ в Казани от РА Меркурий">
-    <title>Микс-пакеты - РА Меркурий | Готовые рекламные решения в Казани</title>
-    
-    <!-- Подключение стилей -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="fonts/fonts.css">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-</head>
-<body>
-    <!-- ==================== ШАПКА САЙТА ==================== -->
-    <header class="header" id="header">
-        <div class="container header__container">
-            <!-- Логотип -->
-            <a href="index.html" class="header__logo">
-                <img src="images/лого1.png" alt="РА Меркурий - логотип">
-            </a>
-            
-            <!-- Меню навигации -->
-            <nav class="header__nav" id="headerNav">
-                <ul class="header__menu">
-                    <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="services.html" class="header__menu-link">Все услуги ▾</a>
-                        <div class="header__dropdown">
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Наружная реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#outdoor">Билборды</a></li>
-                                        <li><a href="services.html#outdoor">Цифровые экраны</a></li>
-                                        <li><a href="services.html#outdoor">Медиафасады</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в лифтах</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#elevators">Стенды в лифтах (ЖК, БЦ)</a></li>
-                                        <li><a href="services.html#elevators">Мониторы (ЖК, новостройки)</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в транспорте</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#transport">Все форматы</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в СМИ</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#media">Телевидение</a></li>
-                                        <li><a href="services.html#media">Радио</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Внутренняя реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#indoor">Аэропорт</a></li>
-                                        <li><a href="services.html#indoor">Торговые центры</a></li>
-                                        <li><a href="services.html#indoor">Кинотеатры</a></li>
-                                        <li><a href="services.html#indoor">Фитнес-клубы</a></li>
-                                        <li><a href="services.html#indoor">АЗС</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Цифровая реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#digital">Яндекс Директ (Поиск, РСЯ)</a></li>
-                                        <li><a href="services.html#digital">SMART TV</a></li>
-                                        <li><a href="services.html#digital">Яндекс Карты</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Производство видеоконтента</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#video">Рекламные видеоролики/аудиоролики</a></li>
-                                        <li><a href="services.html#video">Представительские фильмы</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="header__menu-item"><a href="packages.html" class="header__menu-link">Микс-пакеты</a></li>
-                    <li class="header__menu-item"><a href="index.html#about" class="header__menu-link">О нас</a></li>
-                    <li class="header__menu-item"><a href="index.html#portfolio" class="header__menu-link">Портфолио</a></li>
-                    <li class="header__menu-item"><a href="index.html#clients" class="header__menu-link">Наши клиенты</a></li>
-                    <li class="header__menu-item"><a href="index.html#contacts" class="header__menu-link">Контакты</a></li>
-                </ul>
-            </nav>
-            
-            <!-- Контакты и кнопки -->
-            <div class="header__right">
-                <div class="header__contacts">
-                    <a href="tel:+78432112202" class="header__phone">
-                        <span class="header__contacts-icon">📞</span>
-                        +7 (843) 211-22-02
-                    </a>
-                    <a href="https://yandex.ru/maps/-/CDU~RjgL" target="_blank" class="header__address">
-                        <span class="header__contacts-icon">📍</span>
-                        г. Казань, ул. Фатыха Амирхана 21
-                    </a>
-                    <a href="mailto:media-mteh@yandex.ru" class="header__email">
-                        <span class="header__contacts-icon">✉</span>
-                        media-mteh@yandex.ru
-                    </a>
-                </div>
-                
-                <div class="header__actions">
-                    <!-- Корзина -->
-                    <button class="header__cart" id="cartBtn" aria-label="Открыть корзину услуг">
-                        <svg class="header__cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.70711 15.2929C4.07714 15.9229 4.52331 17 5.41421 17H17M17 17C15.8954 17 15 17.8954 15 19C15 20.1046 15.8954 21 17 21C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17ZM9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 17.8954 5.89543 17 7 17C8.10457 17 9 17.8954 9 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="header__cart-count" id="cartCount">0</span>
-                    </button>
-                    <!-- Кнопка CTA -->
-                    <button class="header__cta" id="headerCtaBtn">Оставить заявку</button>
-                </div>
-            </div>
-            
-            <!-- Бургер-меню -->
-            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Готовые микс-пакеты рекламы под ключ в Казани от РА Меркурий"
+        />
+        <title>
+            Микс-пакеты - РА Меркурий | Готовые рекламные решения в Казани
+        </title>
 
-    <!-- ==================== ПЛАВАЮЩАЯ КНОПКА ЗВОНКА ==================== -->
-    <a href="tel:+78432112202" class="floating-phone" id="floatingPhone" aria-label="Заказать звонок">
-        <img src="images/phone.png" alt="Телефон" class="floating-phone__icon">
-    </a>
+        <!-- Подключение стилей -->
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="fonts/fonts.css" />
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    </head>
+    <body>
+        <!-- ==================== ШАПКА САЙТА ==================== -->
+        <header class="header" id="header">
+            <div class="container header__container">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <img src="images/лого1.png" alt="РА Меркурий - логотип" />
+                </a>
 
-    <!-- ==================== ГЛАВНЫЙ ЭКРАН ==================== -->
-    <section class="page-hero packages-hero">
-        <div class="container">
-            <h1 class="page-hero__title">Готовые микс‑пакеты: реклама «под ключ» с гарантией результата</h1>
-            <p class="page-hero__subtitle">
-                Выберите пакет под бюджет и задачи. Мы берём на себя стратегию, креатив и контроль — 
-                вы получаете рост узнаваемости и продаж
-            </p>
-            
-            <!-- Прогресс-бар -->
-            <div class="progress-bar">
-                <div class="progress-bar__step progress-bar__step--active">
-                    <div class="progress-bar__number">1</div>
-                    <div class="progress-bar__label">Выбор пакета</div>
-                </div>
-                <div class="progress-bar__line"></div>
-                <div class="progress-bar__step">
-                    <div class="progress-bar__number">2</div>
-                    <div class="progress-bar__label">Настройка опций</div>
-                </div>
-                <div class="progress-bar__line"></div>
-                <div class="progress-bar__step">
-                    <div class="progress-bar__number">3</div>
-                    <div class="progress-bar__label">Запуск кампании</div>
-                </div>
-            </div>
-        </div>
-    </section>
+                <!-- Меню навигации -->
+                <nav class="header__nav" id="headerNav">
+                    <ul class="header__menu">
+                        <!-- Выпадающее меню "Все услуги" -->
+                        <li
+                            class="header__menu-item header__menu-item--dropdown"
+                        >
+                            <a href="services.html" class="header__menu-link"
+                                >Все услуги ▾</a
+                            >
+                            <div
+                                class="header__dropdown header__dropdown--multi-column"
+                            >
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Наружная реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Билборды</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Цифровые экраны</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Медиафасады</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в лифтах</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a
+                                                    href="services.html#elevators"
+                                                    >Стенды в лифтах (ЖК, БЦ)</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="services.html#elevators"
+                                                    >Мониторы (ЖК,
+                                                    новостройки)</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
 
-    <!-- ==================== ПАКЕТЫ ==================== -->
-    <section class="packages-section">
-        <div class="container">
-            <div class="packages-grid">
-                <!-- Пакет 1: Лёгкий старт -->
-                <div class="package-card">
-                    <div class="package-card__icon">🚀</div>
-                    <div class="package-card__header">
-                        <h3 class="package-card__title">Лёгкий старт</h3>
-                        <p class="package-card__subtitle">Охват района + геотаргетинг</p>
-                        <div class="package-card__price">от 50 000 руб.</div>
-                        <div class="package-card__period">
-                            <span class="package-card__period-icon">⏱</span>
-                            <span>Период: 2 недели</span>
-                        </div>
-                    </div>
-                    
-                    <ul class="package-card__features">
-                        <li>✅ Экспресс-анализ ниши, конкурентов и ЦА</li>
-                        <li>✅ 1 digital-экран в выбранной локации (~15 000 чел./день)</li>
-                        <li>✅ Реклама в лифтах: 1 пакет (~5 000 чел./день)</li>
-                        <li>✅ Изготовление макета и видеоролика (до 30 сек)</li>
-                        <li>✅ Настройка Яндекс Директ (Поиск, РСЯ, Карты)</li>
-                        <li>✅ Контроль размещения и еженедельная отчётность</li>
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в транспорте</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a
+                                                    href="services.html#transport"
+                                                    >Все форматы</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в СМИ</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#media"
+                                                    >Телевидение</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#media"
+                                                    >Радио</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Внутренняя реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Аэропорт</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Торговые центры</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Кинотеатры</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Фитнес-клубы</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >АЗС</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Цифровая реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >Яндекс Директ (Поиск,
+                                                    РСЯ)</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >SMART TV</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >Яндекс Карты</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Производство видеоконтента</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#video"
+                                                    >Рекламные
+                                                    видеоролики/аудиоролики</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#video"
+                                                    >Представительские фильмы</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Остальные пункты меню -->
+                        <li class="header__menu-item">
+                            <a href="packages.html" class="header__menu-link"
+                                >Локальный 360°</a
+                            >
+                        </li>
+                        <li class="header__menu-item">
+                            <a href="index.html#about" class="header__menu-link"
+                                >О нас</a
+                            >
+                        </li>
+                        <li class="header__menu-item">
+                            <a
+                                href="index.html#portfolio"
+                                class="header__menu-link"
+                                >Портфолио</a
+                            >
+                        </li>
                     </ul>
-                    
-                    <div class="package-card__result">
-                        <strong>📈 Результат:</strong>
-                        рост узнаваемости бренда в районе на +25%, первые лиды из онлайн-канала
-                    </div>
-                    
-                    <!-- Дополнения к пакету -->
-                    <div class="package-card__addons">
-                        <h4>Дополнительно к пакету:</h4>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="landing" data-addon-name="Создание лендинга" data-addon-price="30000">
-                            <span>Создание лендинга (+30 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="signage" data-addon-name="Изготовление вывески" data-addon-price="25000">
-                            <span>Изготовление вывески (+25 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="flyers" data-addon-name="Раздача листовок" data-addon-price="5000">
-                            <span>Раздача листовок (+5 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="tc-placement" data-addon-name="Размещение в ТЦ/кинотеатре" data-addon-price="0">
-                            <span>Размещение в ТЦ/кинотеатре/фитнес-клубе (по запросу)</span>
-                        </label>
-                    </div>
-                    
-                    <button class="btn btn--primary btn--full package-select-btn" data-package-id="start" data-package-name="Лёгкий старт" data-package-price="50000">
-                        Подобрать локацию и рассчитать
-                    </button>
-                </div>
+                </nav>
 
-                <!-- Пакет 2: Кастомный подход -->
-                <div class="package-card package-card--popular">
-                    <div class="package-card__badge">Популярный выбор</div>
-                    <div class="package-card__icon">🎯</div>
-                    <div class="package-card__header">
-                        <h3 class="package-card__title">Кастомный подход</h3>
-                        <p class="package-card__subtitle">Оптимальный охват: мультиформатная кампания</p>
-                        <div class="package-card__price">от 200 000 руб.</div>
-                        <div class="package-card__period">
-                            <span class="package-card__period-icon">⏱</span>
-                            <span>Период: 1 месяц</span>
+                <!-- Контакты и кнопки в одном блоке -->
+                <div class="header__right">
+                    <!-- Контакты -->
+                    <div class="header__contacts">
+                        <div class="header__contacts-phone-row">
+                            <a href="tel:+78432112202" class="header__phone">
+                                <img
+                                    src="images/phone_call_128.png"
+                                    alt="Телефон"
+                                    class="header__contacts-icon"
+                                />
+                                +7 (843) 211-22-02
+                            </a>
+                            <a
+                                href="https://t.me/your_username"
+                                target="_blank"
+                                class="header__messenger-link"
+                                title="Telegram"
+                            >
+                                <img
+                                    src="images/telegram.png"
+                                    alt="Telegram"
+                                    class="header__contacts-icon"
+                                />
+                            </a>
+                            <a
+                                href="https://max.app/your_username"
+                                target="_blank"
+                                class="header__messenger-link"
+                                title="MAX"
+                            >
+                                <img
+                                    src="images/max.png"
+                                    alt="MAX"
+                                    class="header__contacts-icon"
+                                />
+                            </a>
                         </div>
+                        <a
+                            href="https://yandex.ru/maps/-/CPR36864"
+                            class="header__address"
+                        >
+                            <img
+                                src="images/location-pin.png"
+                                alt=""
+                                class="header__contacts-icon"
+                            />
+                            г. Казань
+                        </a>
+                        <a href="mailto:mrc.ra@yandex.ru" class="header__email">
+                            <img
+                                src="images/email.png"
+                                alt=""
+                                class="header__contacts-icon"
+                            />
+                            mrc.ra@yandex.ru
+                        </a>
                     </div>
-                    
-                    <ul class="package-card__features">
-                        <li>✅ Расширенный анализ ниши и ЦА</li>
-                        <li>✅ 5 билбордов/digital-экранов/1–2 медиафасада</li>
-                        <li>✅ Стенды в лифтах (1–2 района)</li>
-                        <li>✅ Видеомониторы в ЖК и видеостойки в метро</li>
-                        <li>✅ Изготовление макета, видео- и аудиоролика</li>
-                        <li>✅ Размещение на 1–2 радиостанциях (прайм-тайм)</li>
-                        <li>✅ Размещение в 1 ТЦ/кинотеатре/фитнес-клубе</li>
-                        <li>✅ Настройка и ведение Яндекс Директ</li>
-                        <li>✅ Ежемесячная аналитика и рекомендации</li>
-                    </ul>
-                    
-                    <div class="package-card__result">
-                        <strong>📈 Результат:</strong>
-                        увеличение трафика на сайт на +40%, рост офлайн-посещений на +15%
-                    </div>
-                    
-                    <!-- Дополнения к пакету -->
-                    <div class="package-card__addons">
-                        <h4>Дополнительно к пакету:</h4>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="landing-pro" data-addon-name="Создание лендинга PRO" data-addon-price="30000">
-                            <span>Создание лендинга (+30 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="signage-pro" data-addon-name="Изготовление вывески PRO" data-addon-price="25000">
-                            <span>Изготовление вывески (+25 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="integration" data-addon-name="Интеграция оффлайн + онлайн" data-addon-price="15000">
-                            <span>Интеграция оффлайн + онлайн (+15 000 руб)</span>
-                        </label>
-                        
-                        <label class="addon-checkbox">
-                            <input type="checkbox" data-addon-id="analytics" data-addon-name="Глубокая аналитика Директ" data-addon-price="20000">
-                            <span>Глубокая аналитика Директ (+20 000 руб/мес)</span>
-                        </label>
-                    </div>
-                    
-                    <button class="btn btn--primary btn--full package-select-btn" data-package-id="custom" data-package-name="Кастомный подход" data-package-price="200000">
-                        Рассчитать стоимость пакета
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ==================== ПОЧЕМУ ЭТО РАБОТАЕТ ==================== -->
-    <section class="why-it-works">
-        <div class="container">
-            <h2 class="section-title">Почему это работает</h2>
-            <p class="section-subtitle">Комбинация оффлайн- и онлайн-каналов даёт синергию</p>
-            
-            <div class="synergy-grid">
-                <div class="synergy-card">
-                    <div class="synergy-card__formula">
-                        <span class="synergy-card__channel">📍 Билборд</span>
-                        <span class="synergy-card__arrow">→</span>
-                        <span class="synergy-card__channel">💻 Ретаргетинг в РСЯ</span>
-                    </div>
-                    <p>Привлекает внимание → Напоминает о бренде</p>
-                </div>
-                
-                <div class="synergy-card">
-                    <div class="synergy-card__formula">
-                        <span class="synergy-card__channel">🛗 Реклама в лифте</span>
-                        <span class="synergy-card__arrow">→</span>
-                        <span class="synergy-card__channel">🗺 Геотаргетинг в Директе</span>
-                    </div>
-                    <p>Формирует доверие → Приводит лидов</p>
-                </div>
-                
-                <div class="synergy-card">
-                    <div class="synergy-card__formula">
-                        <span class="synergy-card__channel">📻 Радио</span>
-                        <span class="synergy-card__arrow">→</span>
-                        <span class="synergy-card__channel">📺 Видео на экранах</span>
-                    </div>
-                    <p>Создаёт аудиообраз → Усиливает визуальное восприятие</p>
-                </div>
-            </div>
-            
-            <div class="synergy-result">
-                <div class="synergy-result__item">
-                    <span class="synergy-result__number">+50%</span>
-                    <span class="synergy-result__label">Рост охвата</span>
-                </div>
-                <div class="synergy-result__item">
-                    <span class="synergy-result__number">+30%</span>
-                    <span class="synergy-result__label">Рост конверсии</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== ИНДИВИДУАЛЬНЫЙ РАСЧЁТ ==================== -->
-    <section class="custom-calc-section">
-        <div class="container">
-            <div class="custom-calc-wrapper">
-                <div class="custom-calc__content">
-                    <h2>Не нашли подходящий вариант?</h2>
-                    <p>Рассчитаем индивидуальный пакет под ваши задачи!</p>
-                    
-                    <form id="customCalcForm" class="form">
-                        <div class="form__group">
-                            <label for="customName">Имя*</label>
-                            <input type="text" id="customName" name="name" required placeholder="Как к вам обращаться">
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customPhone">Телефон*</label>
-                            <input type="tel" id="customPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customBudget">Бюджет кампании</label>
-                            <input type="range" id="customBudget" name="budget" min="50000" max="1000000" step="50000" value="100000">
-                            <div class="range-value">от <span id="budgetValue">100 000</span> руб.</div>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customGoal">Цель кампании</label>
-                            <select id="customGoal" name="goal">
-                                <option value="">Выберите цель</option>
-                                <option value="awareness">Узнаваемость бренда</option>
-                                <option value="leads">Генерация лидов</option>
-                                <option value="sales">Увеличение продаж</option>
-                                <option value="traffic">Трафик на сайт</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customAudience">Целевая аудитория</label>
-                            <select id="customAudience" name="audience">
-                                <option value="">Выберите аудиторию</option>
-                                <option value="business">Собственники бизнеса</option>
-                                <option value="residents">Жители района</option>
-                                <option value="drivers">Автомобилисты</option>
-                                <option value="families">Семьи с детьми</option>
-                                <option value="youth">Молодёжь 18-35</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customLocations">Локации размещения</label>
-                            <select id="customLocations" name="locations">
-                                <option value="">Выберите локацию</option>
-                                <option value="center">Центр Казани</option>
-                                <option value="prospekt">Проспект Победы</option>
-                                <option value="residential">Спальные районы</option>
-                                <option value="metro">У станций метро</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="customComment">Комментарий</label>
-                            <textarea id="customComment" name="comment" placeholder="Опишите вашу задачу подробнее..."></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn--primary btn--full btn--large">
-                            Получить расчёт за 24 часа
+                    <!-- Кнопки действий -->
+                    <div class="header__actions">
+                        <!-- Корзина -->
+                        <button
+                            class="header__cart"
+                            id="cartBtn"
+                            aria-label="Открыть корзину услуг"
+                        >
+                            <svg
+                                class="header__cart-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.70711 15.2929C4.07714 15.9229 4.52331 17 5.41421 17H17M17 17C15.8954 17 15 17.8954 15 19C15 20.1046 15.8954 21 17 21C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17ZM9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 17.8954 5.89543 17 7 17C8.10457 17 9 17.8954 9 19Z"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <span class="header__cart-count" id="cartCount"
+                                >0</span
+                            >
                         </button>
-                    </form>
+                        <!-- Кнопка CTA -->
+                        <button class="header__cta" id="headerCtaBtn">
+                            Оставить заявку
+                        </button>
+                    </div>
                 </div>
-                
-                <div class="custom-calc__info">
-                    <h3>Что вы получите:</h3>
-                    <ul>
-                        <li>📊 Детальный медиаплан с расчётом охвата</li>
-                        <li>💰 Прозрачную смету без скрытых платежей</li>
-                        <li>📈 Прогноз эффективности кампании</li>
-                        <li>🎁 3 варианта оптимизации бюджета</li>
-                        <li>⏱ Срок подготовки: 24 часа</li>
-                    </ul>
-                    
-                    <div class="contact-direct">
-                        <p>Или свяжитесь с нами напрямую:</p>
-                        <a href="tel:+78432112202" class="contact-direct__phone">+7 (843) 211-22-02</a>
-                        <a href="mailto:media-mteh@yandex.ru" class="contact-direct__email">media-mteh@yandex.ru</a>
+
+                <!-- Бургер-меню -->
+                <button
+                    class="header__burger"
+                    id="burgerBtn"
+                    aria-label="Открыть меню"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ==================== ПЛАВАЮЩАЯ КНОПКА ЗВОНКА ==================== -->
+        <a
+            href="tel:+78432112202"
+            class="floating-phone"
+            id="floatingPhone"
+            aria-label="Заказать звонок"
+        >
+            <img
+                src="images/phone.png"
+                alt="Телефон"
+                class="floating-phone__icon"
+            />
+        </a>
+
+        <!-- ==================== ГЛАВНЫЙ ЭКРАН ==================== -->
+        <section class="page-hero packages-hero">
+            <div class="container">
+                <h1 class="page-hero__title">
+                    Готовые микс‑пакеты: реклама «под ключ» с гарантией
+                    результата
+                </h1>
+                <p class="page-hero__subtitle">
+                    Выберите пакет под бюджет и задачи. Мы берём на себя
+                    стратегию, креатив и контроль — вы получаете рост
+                    узнаваемости и продаж
+                </p>
+
+                <!-- Прогресс-бар -->
+                <div class="progress-bar">
+                    <div class="progress-bar__step">
+                        <!-- <div class="progress-bar__step progress-bar__step--active"> -->
+                        <div class="progress-bar__number">1</div>
+                        <div class="progress-bar__label">Выбор пакета</div>
+                    </div>
+                    <div class="progress-bar__line"></div>
+                    <div class="progress-bar__step">
+                        <div class="progress-bar__number">2</div>
+                        <div class="progress-bar__label">Настройка опций</div>
+                    </div>
+                    <div class="progress-bar__line"></div>
+                    <div class="progress-bar__step">
+                        <div class="progress-bar__number">3</div>
+                        <div class="progress-bar__label">Запуск кампании</div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== ПОДВАЛ ==================== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <div class="footer__logo">
-                    <img src="images/лого1.png" alt="РА Меркурий - логотип">
-                    <p>Кросс-медийное рекламное агентство</p>
-                </div>
-                
-                <div class="footer__links">
-                    <h4>Навигация</h4>
-                    <a href="index.html">Главная</a>
-                    <a href="services.html">Услуги</a>
-                    <a href="packages.html">Микс-пакеты</a>
-                    <a href="index.html#contacts">Контакты</a>
-                </div>
-                
-                <div class="footer__contacts">
-                    <h4>Контакты</h4>
-                    <a href="tel:+78432112202">+7 (843) 211-22-02</a>
-                    <a href="mailto:media-mteh@yandex.ru">media-mteh@yandex.ru</a>
-                    <p>г. Казань, ул. Фатыха Амирхана 21</p>
+        <!-- ==================== ПАКЕТЫ ==================== -->
+        <section class="packages-section">
+            <div class="container">
+                <div class="packages-grid">
+                    <!-- Пакет 1: Лёгкий старт -->
+                    <div class="package-card">
+                        <div class="target-visual">
+                            <div class="target-circle"></div>
+                            <div class="target-circle"></div>
+                            <div class="target-circle"></div>
+                        </div>
+
+                        <div class="package-card__header">
+                            <h3 class="package-card__title">Локальный 360°</h3>
+                            <p class="package-card__subtitle">
+                                Комплексное продвижение в выбранной локации:
+                                создадим мощный рекламный контур вокруг вашего
+                                бизнеса.
+                            </p>
+                            <p
+                                style="
+                                    font-weight: 600;
+                                    color: var(--primary-dark);
+                                    margin-bottom: 15px;
+                                "
+                            >
+                                Пакет для тех, кто хочет стать заметным и
+                                узнаваемым!
+                            </p>
+                        </div>
+
+                        <ul class="package-card__features">
+                            <li>
+                                <strong
+                                    >🎯 Точечный охват целевой аудитории</strong
+                                >
+                                Вы платите только за рекламу в нужной локации —
+                                там, где живут и работают ваши клиенты.
+                            </li>
+                            <li>
+                                <strong
+                                    >🔄 Многоканальный охват повышает
+                                    запоминаемость</strong
+                                >
+                                Чем больше точек контакта, тем выше вероятность,
+                                что бренд запомнят и выберут.
+                            </li>
+                            <li>
+                                <strong
+                                    >🔗 Сочетание онлайн‑ и
+                                    офлайн‑каналов</strong
+                                >
+                                <em>Оффлайн</em> (билборд, лифты, листовки) —
+                                работает на узнаваемость и доверие: люди видят
+                                «физическое присутствие» бизнеса в районе.<br />
+                                <em>Онлайн</em> (Яндекс Директ, Карты) —
+                                закрывает потребность в поиске: когда клиент
+                                ищет услугу, он сразу находит вашу компанию.
+                            </li>
+                            <li>
+                                <strong>⏱ Экономия времени и ресурсов</strong>
+                                Не нужно:<br />
+                                — искать разных подрядчиков для билбордов,
+                                лифтовой рекламы, листовок;<br />
+                                — настраивать Яндекс Директ самостоятельно или
+                                нанимать специалиста;<br />
+                                — контролировать несколько кампаний;<br />
+                                — искать дизайнеров, если у вас нет
+                                креативов.<br />
+                                <em
+                                    >Мы всё берём на себя — вы получаете «под
+                                    ключ» готовую стратегию и ее реализацию.</em
+                                >
+                            </li>
+                            <li>
+                                <strong
+                                    >📈 Быстрый старт и измеримый
+                                    результат</strong
+                                >
+                                Запуск кампании занимает 1–2 недели.
+                                Отслеживание эффективности через
+                                онлайн‑конверсии (звонки, заявки, переходы на
+                                сайт), в оффлайн — промокоды, QR-коды,
+                                уникальные номера телефонов.
+                            </li>
+                            <li>
+                                <strong>💰 Экономия бюджета</strong>
+                                Пакет дешевле, чем заказывать каждый канал
+                                отдельно. Дополнительная скидка в зависимости от
+                                количества площадок, формата и периода
+                                размещения.
+                            </li>
+                        </ul>
+
+                        <div class="package-card__bonus">
+                            <h4>
+                                🎁 При покупке пакета приятный БОНУС на выбор:
+                            </h4>
+                            <ul
+                                style="
+                                    list-style: none;
+                                    padding-left: 0;
+                                    margin-bottom: 0;
+                                "
+                            >
+                                <li
+                                    style="
+                                        border-bottom: none;
+                                        padding: 5px 0;
+                                        font-size: 14px;
+                                    "
+                                >
+                                    ✦ <strong>Экспресс-анализ</strong> ниши,
+                                    целевой аудитории, актуальных трендов (будет
+                                    понимание, где и кому показывать рекламу).
+                                </li>
+                                <li
+                                    style="
+                                        border-bottom: none;
+                                        padding: 5px 0;
+                                        font-size: 14px;
+                                    "
+                                >
+                                    ✦ <strong>Изготовление макета</strong> или
+                                    рекламного видеоролика.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p class="package-card__footer-text">
+                            Пакет можно адаптировать под ваши задачи и бюджет.
+                            Выбирайте подходящие каналы коммуникации, и мы
+                            подготовим вам подробный расчет в течение 24 часов.
+                        </p>
+
+                        <!-- Дополнения к пакету -->
+                        <div class="package-card__addons">
+                            <h4>Дополнительно к пакету:</h4>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="billboards"
+                                    data-addon-name="Билборды 3х6"
+                                    data-addon-price="40000"
+                                />
+                                <span>Билборды 3х6 от 40 000 руб./месяц</span>
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="elevators"
+                                    data-addon-name="Реклама в лифтах"
+                                    data-addon-price="5500"
+                                />
+                                <span
+                                    >Реклама в лифтах от 5 500 руб./15
+                                    дней</span
+                                >
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="yandex_direct"
+                                    data-addon-name="Яндекс Директ"
+                                    data-addon-price="20000"
+                                />
+                                <span class="addon-text-small"
+                                    >Настройка Яндекс Директ (Поиск, РСЯ, Карты)
+                                    от 20 000 руб. <br /><small
+                                        >+ Бюджет (расчитывается
+                                        отдельно)</small
+                                    ></span
+                                >
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="flyers"
+                                    data-addon-name="Раздача листовок"
+                                    data-addon-price="600"
+                                />
+                                <span>Раздача листовок от 600 руб./час</span>
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="tc_cinema"
+                                    data-addon-name="Реклама в ТЦ/Кинотеатрах"
+                                    data-addon-price="0"
+                                />
+                                <span
+                                    >Реклама в ТЦ/кинотеатре/фитнес-клубе (по
+                                    запросу)</span
+                                >
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="design_video"
+                                    data-addon-name="Изготовление макета/видео"
+                                    data-addon-price="3000"
+                                />
+                                <span
+                                    >Изготовление макета, видеоролика от 3 000
+                                    руб.</span
+                                >
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="signage_prod"
+                                    data-addon-name="Изготовление вывески"
+                                    data-addon-price="0"
+                                />
+                                <span>Изготовление вывески (по запросу)</span>
+                            </label>
+
+                            <label class="addon-checkbox">
+                                <input
+                                    type="checkbox"
+                                    data-addon-id="passportization"
+                                    data-addon-name="Паспортизация вывески"
+                                    data-addon-price="0"
+                                />
+                                <span>Паспортизация вывески (по запросу)</span>
+                            </label>
+
+                            <div class="addons-bonus-section">
+                                <p class="bonus-label">
+                                    🎁 Выберите ваш бонус:
+                                </p>
+                                <label class="addon-checkbox bonus-item">
+                                    <input
+                                        type="checkbox"
+                                        data-addon-id="bonus_analysis"
+                                        data-addon-name="БОНУС: Экспресс-анализ"
+                                        data-addon-price="0"
+                                    />
+                                    <span
+                                        >Экспресс-анализ ниши, ЦА и
+                                        трендов</span
+                                    >
+                                </label>
+
+                                <label class="addon-checkbox bonus-item">
+                                    <input
+                                        type="checkbox"
+                                        data-addon-id="bonus_creative"
+                                        data-addon-name="БОНУС: Макет/Видео"
+                                        data-addon-price="0"
+                                    />
+                                    <span
+                                        >Изготовление макета или
+                                        видеоролика</span
+                                    >
+                                </label>
+                            </div>
+                        </div>
+
+                        <button
+                            class="btn btn--primary btn--full package-select-btn"
+                            data-package-id="local360"
+                            data-package-name="Локальный 360°"
+                        >
+                            Подобрать локацию и рассчитать
+                        </button>
+                    </div>
                 </div>
             </div>
-            
-            <div class="footer__copyright">
-                <p>&copy; 2024 РА Меркурий. Все права защищены.</p>
+        </section>
+
+        <!-- ==================== ПОЧЕМУ ЭТО РАБОТАЕТ ==================== -->
+        <section class="why-it-works">
+            <div class="container">
+                <h2 class="section-title">Почему это работает</h2>
+                <p class="section-subtitle">
+                    Комбинация оффлайн- и онлайн-каналов даёт синергию
+                </p>
+
+                <div class="synergy-grid">
+                    <div class="synergy-card">
+                        <div class="synergy-card__formula">
+                            <span class="synergy-card__channel"
+                                >📍 Билборд</span
+                            >
+                            <span class="synergy-card__arrow">→</span>
+                            <span class="synergy-card__channel"
+                                >💻 Ретаргетинг в РСЯ</span
+                            >
+                        </div>
+                        <p>Привлекает внимание → Напоминает о бренде</p>
+                    </div>
+
+                    <div class="synergy-card">
+                        <div class="synergy-card__formula">
+                            <span class="synergy-card__channel"
+                                >🛗 Реклама в лифте</span
+                            >
+                            <span class="synergy-card__arrow">→</span>
+                            <span class="synergy-card__channel"
+                                >🗺 Геотаргетинг в Директе</span
+                            >
+                        </div>
+                        <p>Формирует доверие → Приводит лидов</p>
+                    </div>
+
+                    <div class="synergy-card">
+                        <div class="synergy-card__formula">
+                            <span class="synergy-card__channel">📻 Радио</span>
+                            <span class="synergy-card__arrow">→</span>
+                            <span class="synergy-card__channel"
+                                >📺 Видео на экранах</span
+                            >
+                        </div>
+                        <p>
+                            Создаёт аудиообраз → Усиливает визуальное восприятие
+                        </p>
+                    </div>
+                </div>
+
+                <div class="synergy-result">
+                    <div class="synergy-result__item">
+                        <span class="synergy-result__number">+50%</span>
+                        <span class="synergy-result__label">Рост охвата</span>
+                    </div>
+                    <div class="synergy-result__item">
+                        <span class="synergy-result__number">+30%</span>
+                        <span class="synergy-result__label"
+                            >Рост конверсии</span
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ИНДИВИДУАЛЬНЫЙ РАСЧЁТ ==================== -->
+        <section class="custom-calc-section">
+            <div class="container">
+                <div class="custom-calc-wrapper">
+                    <div class="custom-calc__content">
+                        <h2>Не нашли подходящий вариант?</h2>
+                        <p>Рассчитаем индивидуальный пакет под ваши задачи!</p>
+
+                        <form id="customCalcForm" class="form">
+                            <div class="form__group">
+                                <label for="customName">Имя*</label>
+                                <input
+                                    type="text"
+                                    id="customName"
+                                    name="name"
+                                    required
+                                    placeholder="Как к вам обращаться"
+                                />
+                            </div>
+
+                            <div class="form__group">
+                                <label for="customPhone">Телефон*</label>
+                                <input
+                                    type="tel"
+                                    id="customPhone"
+                                    name="phone"
+                                    required
+                                    placeholder="+7 (___) ___-__-__"
+                                />
+                            </div>
+
+                            <div class="form__group">
+                        <label for="cartBudgetSelect">Примерный бюджет</label>
+                        <select id="cartBudgetSelect" name="budget">
+                            <option value="">Не выбрано</option>
+                            <option value="50000-100000">
+                                50 000 - 100 000 руб
+                            </option>
+                            <option value="100000-300000">
+                                100 000 - 300 000 руб
+                            </option>
+                            <option value="300000-500000">
+                                300 000 - 500 000 руб
+                            </option>
+                            <option value="500000+">от 500 000 руб</option>
+                            <option value="Свой вариант">
+                                Свой вариант (укажу в комментарии)
+                            </option>
+                        </select>
+                    </div>
+
+                            <div class="form__group">
+                                <label for="cartParams"
+                                    >Параметры рекламной кампании</label
+                                >
+                                <textarea
+                                    id="cartParams"
+                                    name="params"
+                                    placeholder="Укажите хронометраж ролика, формат печати или другие данные"
+                                    class="form__input-subtle"
+                                ></textarea>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="customLocations"
+                                    >Локации размещения</label
+                                >
+                                <select id="customLocations" name="locations">
+                                    <option value="">Выберите локацию</option>
+                                    <option value="center">Центр Казани</option>
+                                    <option value="prospekt">
+                                        Проспект Победы
+                                    </option>
+                                    <option value="residential">
+                                        Спальные районы
+                                    </option>
+                                    <option value="metro">
+                                        У станций метро
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="customComment">Комментарий</label>
+                                <textarea
+                                    id="customComment"
+                                    name="comment"
+                                    placeholder="Опишите вашу задачу подробнее..."
+                                ></textarea>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="btn btn--primary btn--full btn--large"
+                            >
+                                Получить расчёт за 24 часа
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="custom-calc__info">
+                        <h3>Что вы получите:</h3>
+                        <ul>
+                            <li>📊 Детальный медиаплан с расчётом охвата</li>
+                            <li>💰 Прозрачную смету без скрытых платежей</li>
+                            <li>📈 Прогноз эффективности кампании</li>
+                            <li>🎁 3 варианта оптимизации бюджета</li>
+                            <li>⏱ Срок подготовки: 24 часа</li>
+                        </ul>
+
+                        <div class="contact-direct">
+                            <p>Или свяжитесь с нами напрямую:</p>
+                            <a
+                                href="tel:+78432112202"
+                                class="contact-direct__phone"
+                                >+7 (843) 211-22-02</a
+                            >
+                            <a
+                                href="mailto:mrc.ra@yandex.ru"
+                                class="contact-direct__email"
+                                >mrc.ra@yandex.ru</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ПОДВАЛ ==================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__content">
+                    <div class="footer__logo">
+                        <img
+                            src="images/лого1.png"
+                            alt="РА Меркурий - логотип"
+                        />
+                        <p>Кросс-медийное рекламное агентство</p>
+                    </div>
+
+                    <div class="footer__links">
+                        <h4>Навигация</h4>
+                        <a href="index.html">Главная</a>
+                        <a href="services.html">Услуги</a>
+                        <a href="packages.html">Микс-пакеты</a>
+                        <a href="index.html#contacts">Контакты</a>
+                    </div>
+
+                    <div class="footer__contacts">
+                        <h4>Контакты</h4>
+                        <a href="tel:+78432112202">+7 (843) 211-22-02</a>
+                        <a href="mailto:mrc.ra@yandex.ru">mrc.ra@yandex.ru</a>
+                        <p>г. Казань, ул. Фатыха Амирхана 21</p>
+                    </div>
+                </div>
+
+                <div class="footer__copyright">
+                    <p>&copy; 2024 РА Меркурий. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ==================== МОДАЛЬНОЕ ОКНО КОРЗИНЫ ==================== -->
+        <div class="modal" id="cartModal">
+            <div class="modal__overlay" id="cartModalOverlay"></div>
+            <div class="modal__content">
+                <button
+                    class="modal__close"
+                    id="cartClose"
+                    aria-label="Закрыть"
+                >
+                    &times;
+                </button>
+                <h2 class="modal__title">Корзина услуг</h2>
+
+                <div id="cartItems" class="cart-items">
+                    <p class="cart-items__empty">🛒 Корзина пуста</p>
+                </div>
+
+                <div style="text-align: center; margin-bottom: 25px">
+                    <a
+                        href="services.html"
+                        class="btn btn--secondary"
+                        style="font-size: 14px; padding: 8px 20px"
+                    >
+                        + Добавить еще услугу
+                    </a>
+                </div>
+
+                <form id="cartForm" class="form cart-form">
+                    <div class="form__group">
+                        <label for="cartName">Имя*</label>
+                        <input type="text" id="cartName" name="name" required />
+                    </div>
+                    <div class="form__group">
+                        <label for="cartCompany">Компания*</label>
+                        <input
+                            type="text"
+                            id="cartCompany"
+                            name="company"
+                            required
+                        />
+                    </div>
+                    <div class="form__group">
+                        <label for="cartPhone">Телефон*</label>
+                        <input
+                            type="tel"
+                            id="cartPhone"
+                            name="phone"
+                            required
+                            placeholder="+7 (___) ___-__-__"
+                        />
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartEmail">Канал коммуникации</label>
+                        <input
+                            type="text"
+                            id="cartEmail"
+                            name="email"
+                            placeholder="Куда отправить ответ"
+                        />
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartLocation">Выберите локацию</label>
+                        <select id="cartLocation" name="location">
+                            <option value="">Не выбрано</option>
+                            <option value="Авиастроительный">
+                                Авиастроительный район
+                            </option>
+                            <option value="Вахитовский">
+                                Вахитовский район
+                            </option>
+                            <option value="Дербышки">Дербышки</option>
+                            <option value="Кировский">Кировский район</option>
+                            <option value="Московский">Московский район</option>
+                            <option value="Ново-Савиновский">
+                                Ново-Савиновский район
+                            </option>
+                            <option value="Приволжский">
+                                Приволжский район
+                            </option>
+                            <option value="Советский">Советский район</option>
+                            <option value="Свой вариант">
+                                Свой вариант (укажу в комментарии)
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartBudgetSelect">Примерный бюджет</label>
+                        <select id="cartBudgetSelect" name="budget">
+                            <option value="">Не выбрано</option>
+                            <option value="50000-100000">
+                                50 000 - 100 000 руб
+                            </option>
+                            <option value="100000-300000">
+                                100 000 - 300 000 руб
+                            </option>
+                            <option value="300000-500000">
+                                300 000 - 500 000 руб
+                            </option>
+                            <option value="500000+">от 500 000 руб</option>
+                            <option value="Свой вариант">
+                                Свой вариант (укажу в комментарии)
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartPeriod">Сроки кампании</label>
+                        <div class="date-range">
+                            <input
+                                type="text"
+                                id="cartPeriodStart"
+                                name="period_start"
+                                placeholder="С (дд.мм.гггг)"
+                                class="datepicker"
+                            />
+                            <span>—</span>
+                            <input
+                                type="text"
+                                id="cartPeriodEnd"
+                                name="period_end"
+                                placeholder="По (дд.мм.гггг)"
+                                class="datepicker"
+                            />
+                        </div>
+                        <p class="form__hint">
+                            💡 Минимальный срок кампании: 15 дней
+                        </p>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartParams"
+                            >Параметры рекламной кампании</label
+                        >
+                        <textarea
+                            id="cartParams"
+                            name="params"
+                            placeholder="Укажите хронометраж ролика, формат печати или другие данные"
+                            class="form__input-subtle"
+                        ></textarea>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="cartComment">Комментарий</label>
+                        <textarea
+                            id="cartComment"
+                            name="comment"
+                            placeholder="Ваши пожелания"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Отправить на просчёт
+                    </button>
+                </form>
             </div>
         </div>
-    </footer>
 
-    <!-- ==================== МОДАЛЬНОЕ ОКНО КОРЗИНЫ ==================== -->
-    <div class="modal" id="cartModal">
-        <div class="modal__overlay" id="cartModalOverlay"></div>
-        <div class="modal__content">
-            <button class="modal__close" id="cartClose" aria-label="Закрыть">&times;</button>
-            <h2 class="modal__title">Корзина услуг</h2>
-            <div id="cartItems" class="cart-items">
-                <p class="cart-items__empty">🛒 Корзина пуста</p>
+        <!-- ==================== МОДАЛЬНОЕ ОКНО ЗАЯВКИ ==================== -->
+        <div class="modal" id="contactModal">
+            <div class="modal__overlay" id="contactModalOverlay"></div>
+            <div class="modal__content">
+                <button
+                    class="modal__close"
+                    id="contactClose"
+                    aria-label="Закрыть"
+                >
+                    &times;
+                </button>
+                <h2 class="modal__title">Оставить заявку</h2>
+                <form id="headerContactForm" class="form">
+                    <div class="form__group">
+                        <label for="headerName">Имя*</label>
+                        <input
+                            type="text"
+                            id="headerName"
+                            name="name"
+                            required
+                        />
+                    </div>
+                    <div class="form__group">
+                        <label for="headerPhone">Телефон*</label>
+                        <input
+                            type="tel"
+                            id="headerPhone"
+                            name="phone"
+                            required
+                            placeholder="+7 (___) ___-__-__"
+                        />
+                    </div>
+                    <div class="form__group">
+                        <label for="headerEmail">E-mail</label>
+                        <input type="email" id="headerEmail" name="email" />
+                    </div>
+                    <div class="form__group">
+                        <label for="headerMessage">Сообщение</label>
+                        <textarea
+                            id="headerMessage"
+                            name="message"
+                            placeholder="Ваш вопрос или пожелания"
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Отправить
+                    </button>
+                </form>
             </div>
-            <form id="cartForm" class="form cart-form">
-                <div class="form__group">
-                    <label for="cartName">Имя*</label>
-                    <input type="text" id="cartName" name="name" required>
-                </div>
-                <div class="form__group">
-                    <label for="cartCompany">Компания*</label>
-                    <input type="text" id="cartCompany" name="company" required>
-                </div>
-                <div class="form__group">
-                    <label for="cartPhone">Телефон*</label>
-                    <input type="tel" id="cartPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                </div>
-                <div class="form__group">
-                    <label for="cartEmail">E-mail</label>
-                    <input type="email" id="cartEmail" name="email">
-                </div>
-                <div class="form__group">
-                    <label for="cartBudgetSelect">Примерный бюджет</label>
-                    <select id="cartBudgetSelect" name="budget">
-                        <option value="">Не выбрано</option>
-                        <option value="50000-100000">50 000 - 100 000 руб</option>
-                        <option value="100000-300000">100 000 - 300 000 руб</option>
-                        <option value="300000-500000">300 000 - 500 000 руб</option>
-                        <option value="500000+">от 500 000 руб</option>
-                    </select>
-                </div>
-                <div class="form__group">
-                    <label for="cartComment">Комментарий</label>
-                    <textarea id="cartComment" name="comment" placeholder="Пожелания по кампании"></textarea>
-                </div>
-                <button type="submit" class="btn btn--primary btn--full">Отправить на просчёт</button>
-            </form>
         </div>
-    </div>
 
-    <!-- ==================== МОДАЛЬНОЕ ОКНО ЗАЯВКИ ==================== -->
-    <div class="modal" id="contactModal">
-        <div class="modal__overlay" id="contactModalOverlay"></div>
-        <div class="modal__content">
-            <button class="modal__close" id="contactClose" aria-label="Закрыть">&times;</button>
-            <h2 class="modal__title">Оставить заявку</h2>
-            <form id="headerContactForm" class="form">
-                <div class="form__group">
-                    <label for="headerName">Имя*</label>
-                    <input type="text" id="headerName" name="name" required>
-                </div>
-                <div class="form__group">
-                    <label for="headerPhone">Телефон*</label>
-                    <input type="tel" id="headerPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                </div>
-                <div class="form__group">
-                    <label for="headerEmail">E-mail</label>
-                    <input type="email" id="headerEmail" name="email">
-                </div>
-                <div class="form__group">
-                    <label for="headerMessage">Сообщение</label>
-                    <textarea id="headerMessage" name="message" placeholder="Ваш вопрос или пожелания"></textarea>
-                </div>
-                <button type="submit" class="btn btn--primary btn--full">Отправить</button>
-            </form>
+        <!-- ==================== TOAST УВЕДОМЛЕНИЯ ==================== -->
+        <div class="toast" id="toast">
+            <p class="toast__message"></p>
         </div>
-    </div>
 
-    <!-- ==================== TOAST УВЕДОМЛЕНИЯ ==================== -->
-    <div class="toast" id="toast">
-        <p class="toast__message"></p>
-    </div>
-
-    <!-- Подключение скриптов -->
-    <script src="js/main.js"></script>
-</body>
+        <!-- Подключение скриптов -->
+        <script src="js/main.js"></script>
+    </body>
 </html>

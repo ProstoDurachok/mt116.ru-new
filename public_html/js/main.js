@@ -3,6 +3,29 @@
 Версия: 3.0 (ПОЛНОСТЬЮ РАБОЧАЯ)
 ===================================================== */
 
+function moveCaseSlider(button, direction) {
+    const slider = button.parentElement;
+    const track = slider.querySelector('.case-slider__track');
+    const counter = slider.querySelector('.case-slider__counter');
+    const slides = track.querySelectorAll('img');
+    
+    // Получаем текущий индекс из дата-атрибута или ставим 0
+    let currentIndex = parseInt(slider.getAttribute('data-index') || 0);
+    
+    currentIndex += direction;
+    
+    // Зацикливание
+    if (currentIndex >= slides.length) currentIndex = 0;
+    if (currentIndex < 0) currentIndex = slides.length - 1;
+    
+    // Сдвигаем трек
+    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+    
+    // Обновляем индекс и счетчик
+    slider.setAttribute('data-index', currentIndex);
+    counter.innerText = `${currentIndex + 1} / ${slides.length}`;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     console.log('✅ DOM загружен, инициализация скриптов...');
     

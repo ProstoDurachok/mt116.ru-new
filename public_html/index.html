@@ -1,831 +1,2213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Кросс-медийное рекламное агентство Меркурий в Казани. Наружная реклама, digital, СМИ, видеопродакшн">
-    <title>РА Меркурий - Кросс-медийное рекламное агентство в Казани</title>
-    
-    <!-- Подключение стилей -->
-    <link rel="stylesheet" href="css/style.css">
-    
-    <!-- Подключение шрифтов (из старой папки fonts) -->
-    <link rel="stylesheet" href="fonts/fonts.css">
-    
-    <!-- Favicon -->
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Кросс-медийное рекламное агентство Меркурий в Казани. Наружная реклама, digital, СМИ, видеопродакшн"
+        />
+        <title>
+            РА “Меркурий” - рекламное агентство полного цикла в Казани
+        </title>
 
-</head>
-<body>
-    <!-- ==================== ШАПКА САЙТА ==================== -->
-    <header class="header" id="header">
-        <div class="container header__container">
-            <!-- Логотип -->
-            <a href="index.html" class="header__logo">
-                <img src="images/лого1.png" alt="РА Меркурий - логотип">
-            </a>
-            
-            <!-- Меню навигации -->
-            <nav class="header__nav" id="headerNav">
-                <ul class="header__menu">
-                    <!-- Выпадающее меню "Все услуги" -->
-                    <li class="header__menu-item header__menu-item--dropdown">
-                        <a href="services.html" class="header__menu-link">Все услуги ▾</a>
-                        <div class="header__dropdown header__dropdown--multi-column">
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Наружная реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#outdoor">Билборды</a></li>
-                                        <li><a href="services.html#outdoor">Цифровые экраны</a></li>
-                                        <li><a href="services.html#outdoor">Медиафасады</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в лифтах</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#elevators">Стенды в лифтах (ЖК, БЦ)</a></li>
-                                        <li><a href="services.html#elevators">Мониторы (ЖК, новостройки)</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в транспорте</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#transport">Все форматы</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Реклама в СМИ</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#media">Телевидение</a></li>
-                                        <li><a href="services.html#media">Радио</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Внутренняя реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#indoor">Аэропорт</a></li>
-                                        <li><a href="services.html#indoor">Торговые центры</a></li>
-                                        <li><a href="services.html#indoor">Кинотеатры</a></li>
-                                        <li><a href="services.html#indoor">Фитнес-клубы</a></li>
-                                        <li><a href="services.html#indoor">АЗС</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            
-                            <div class="header__dropdown-column">
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Цифровая реклама</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#digital">Яндекс Директ (Поиск, РСЯ)</a></li>
-                                        <li><a href="services.html#digital">SMART TV</a></li>
-                                        <li><a href="services.html#digital">Яндекс Карты</a></li>
-                                    </ul>
-                                </div>
-                                <div class="header__dropdown-category">
-                                    <span class="header__dropdown-title">Производство видеоконтента</span>
-                                    <ul class="header__dropdown-submenu">
-                                        <li><a href="services.html#video">Рекламные видеоролики/аудиоролики</a></li>
-                                        <li><a href="services.html#video">Представительские фильмы</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    
-                    <!-- Остальные пункты меню -->
-                    <li class="header__menu-item"><a href="packages.html" class="header__menu-link">Микс-пакеты</a></li>
-                    <li class="header__menu-item"><a href="#about" class="header__menu-link">О нас</a></li>
-                    <li class="header__menu-item"><a href="#portfolio" class="header__menu-link">Портфолио</a></li>
-                    <li class="header__menu-item"><a href="#clients" class="header__menu-link">Наши клиенты</a></li>
-                    <li class="header__menu-item"><a href="#contacts" class="header__menu-link">Контакты</a></li>
-                </ul>
-            </nav>
-            
-            <!-- Контакты и кнопки в одном блоке -->
-            <div class="header__right">
-                <!-- Контакты -->
-                <div class="header__contacts">
-                    <a href="tel:+78432112202" class="header__phone">
-                        <img src="images/phone_call_128.png" alt="Телефон" class="header__contacts-icon">
-                        +7 (843) 211-22-02
-                    </a>
-                    <a href="https://yandex.ru/maps/-/CPR36864" class="header__address">
-                        <img src="images/location-pin.png" alt="Адрес" class="header__contacts-icon">
-                        г. Казань, ул. Фатыха Амирхана 21
-                    </a>
-                    <a href="mailto:media-mteh@yandex.ru" class="header__email">
-                        <img src="images/email.png" alt="Эл. почта" class="header__contacts-icon">
-                        media-mteh@yandex.ru
-                    </a>
-                </div>
-                
-                <!-- Кнопки действий -->
-                <div class="header__actions">
-                    <!-- Корзина -->
-                    <button class="header__cart" id="cartBtn" aria-label="Открыть корзину услуг">
-                        <svg class="header__cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.70711 15.2929C4.07714 15.9229 4.52331 17 5.41421 17H17M17 17C15.8954 17 15 17.8954 15 19C15 20.1046 15.8954 21 17 21C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17ZM9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 17.8954 5.89543 17 7 17C8.10457 17 9 17.8954 9 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="header__cart-count" id="cartCount">0</span>
-                    </button>
-                    <!-- Кнопка CTA -->
-                    <button class="header__cta" id="headerCtaBtn">Оставить заявку</button>
-                </div>
-            </div>
-            
-            <!-- Бургер-меню -->
-            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
-    <!-- ==================== ПЛАВАЮЩАЯ КНОПКА ЗВОНКА ==================== -->
-    <a href="tel:+78432112202" class="floating-phone" id="floatingPhone" aria-label="Заказать звонок">
-        <img src="images/phone.png" alt="Телефон" class="floating-phone__icon">
-    </a>
+        <!-- Подключение стилей -->
+        <link rel="stylesheet" href="css/style.css" />
 
-    <!-- ==================== ОСНОВНОЙ КОНТЕНТ ==================== -->
-    <main>
-        <!-- Секция 1: Главный экран -->
-        <section class="hero" id="hero">
-            <!-- Фоновое изображение -->
-            <div class="hero__bg">
-                <img src="images/фон2.jpg" alt="" class="hero__bg-img">
-                <div class="hero__overlay"></div>
-            </div>
-            
-            <div class="container hero__container">
-                <div class="hero__content">
-                    <h1 class="hero__title">
-                        Кросс-медийное рекламное агентство <span class="hero__accent">«Меркурий»</span>
-                    </h1>
-                    
-                    <p class="hero__subtitle">
-                        Используем комбинацию различных каналов коммуникации:
-                    </p>
-                    
-                    <ul class="hero__features">
-                        <li>Наружная реклама</li>
-                        <li>Реклама в СМИ</li>
-                        <li>Digital-реклама</li>
-                        <li>Indoor-реклама</li>
+        <!-- Подключение шрифтов (из старой папки fonts) -->
+        <link rel="stylesheet" href="fonts/fonts.css" />
+
+        <!-- Favicon -->
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    </head>
+    <body>
+        <!-- ==================== ШАПКА САЙТА ==================== -->
+        <header class="header" id="header">
+            <div class="container header__container">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <img src="images/лого1.png" alt="РА Меркурий - логотип" />
+                </a>
+
+                <!-- Меню навигации -->
+                <nav class="header__nav" id="headerNav">
+                    <ul class="header__menu">
+                        <!-- Выпадающее меню "Все услуги" -->
+                        <li
+                            class="header__menu-item header__menu-item--dropdown"
+                        >
+                            <a href="services.html" class="header__menu-link"
+                                >Все услуги ▾</a
+                            >
+                            <div
+                                class="header__dropdown header__dropdown--multi-column"
+                            >
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Наружная реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Билборды</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Цифровые экраны</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#outdoor"
+                                                    >Медиафасады</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в лифтах</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a
+                                                    href="services.html#elevators"
+                                                    >Стенды в лифтах (Жилые
+                                                    дома, БЦ)</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="services.html#elevators"
+                                                    >Мониторы (ЖК,
+                                                    новостройки)</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в транспорте</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a
+                                                    href="services.html#transport"
+                                                    >Все форматы</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Реклама в СМИ</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#media"
+                                                    >Телевидение</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#media"
+                                                    >Радио</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Внутренняя реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Аэропорт</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Торговые центры</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Кинотеатры</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >Фитнес-клубы</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >АЗС</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#indoor"
+                                                    >МФЦ</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="header__dropdown-column">
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Цифровая реклама</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >Яндекс Директ (Поиск,
+                                                    РСЯ)</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >SMART TV</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#digital"
+                                                    >Яндекс Карты</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="header__dropdown-category">
+                                        <span class="header__dropdown-title"
+                                            >Производство видеоконтента</span
+                                        >
+                                        <ul class="header__dropdown-submenu">
+                                            <li>
+                                                <a href="services.html#video"
+                                                    >Рекламные
+                                                    видеоролики/аудиоролики</a
+                                                >
+                                            </li>
+                                            <li>
+                                                <a href="services.html#video"
+                                                    >Представительские фильмы</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Остальные пункты меню -->
+                        <li class="header__menu-item">
+                            <a href="packages.html" class="header__menu-link"
+                                >Локальный 360°</a
+                            >
+                        </li>
+                        <li class="header__menu-item">
+                            <a href="#about" class="header__menu-link">О нас</a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a href="#portfolio" class="header__menu-link"
+                                >Портфолио</a
+                            >
+                        </li>
                     </ul>
-                    
-                    <div class="hero__description">
-                        <p class="hero__description-text">
-                            Комплексные рекламные решения для бизнеса, чтобы ваш бренд увидели, запомнили и выбрали
-                        </p>
+                </nav>
+
+                <!-- Контакты и кнопки в одном блоке -->
+                <div class="header__right">
+                    <!-- Контакты -->
+                    <div class="header__contacts">
+                        <div class="header__contacts-phone-row">
+                            <a href="tel:+78432112202" class="header__phone">
+                                <img
+                                    src="images/phone_call_128.png"
+                                    alt="Телефон"
+                                    class="header__contacts-icon"
+                                />
+                                +7 (843) 211-22-02
+                            </a>
+                            <a
+                                href="https://t.me/your_username"
+                                target="_blank"
+                                class="header__messenger-link"
+                                title="Telegram"
+                            >
+                                <img
+                                    src="images/telegram.png"
+                                    alt="Telegram"
+                                    class="header__contacts-icon"
+                                />
+                            </a>
+                            <a
+                                href="https://max.app/your_username"
+                                target="_blank"
+                                class="header__messenger-link"
+                                title="MAX"
+                            >
+                                <img
+                                    src="images/max.png"
+                                    alt="MAX"
+                                    class="header__contacts-icon"
+                                />
+                            </a>
+                        </div>
+                        <a
+                            href="https://yandex.ru/maps/-/CPR36864"
+                            class="header__address"
+                        >
+                            <img
+                                src="images/location-pin.png"
+                                alt=""
+                                class="header__contacts-icon"
+                            />
+                            г. Казань
+                        </a>
+                        <a href="mailto:mrc.ra@yandex.ru" class="header__email">
+                            <img
+                                src="images/email.png"
+                                alt=""
+                                class="header__contacts-icon"
+                            />
+                            mrc.ra@yandex.ru
+                        </a>
                     </div>
-                    
-                    <div class="hero__mix-info">
-                        <p class="hero__mix-text">
-                            Для вашего удобства мы создали эффективные <strong>Микс-пакеты</strong>, где современные Digital-технологии дополняют традиционные рекламные форматы.
-                        </p>
-                        <p class="hero__mix-text">
-                            Воспользуйтесь готовыми предложениями или соберите свой Медиамикс-комплект.
-                        </p>
-                    </div>
-                    
-                    <div class="hero__buttons">
-                        <a href="packages.html" class="btn btn--primary">Выбрать Микс-пакет</a>
-                        <a href="services.html" class="btn btn--secondary">Собрать свой Микс-пакет</a>
+
+                    <!-- Кнопки действий -->
+                    <div class="header__actions">
+                        <!-- Корзина -->
+                        <button
+                            class="header__cart"
+                            id="cartBtn"
+                            aria-label="Открыть корзину услуг"
+                        >
+                            <svg
+                                class="header__cart-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.70711 15.2929C4.07714 15.9229 4.52331 17 5.41421 17H17M17 17C15.8954 17 15 17.8954 15 19C15 20.1046 15.8954 21 17 21C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17ZM9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 17.8954 5.89543 17 7 17C8.10457 17 9 17.8954 9 19Z"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <span class="header__cart-count" id="cartCount"
+                                >0</span
+                            >
+                        </button>
+                        <!-- Кнопка CTA -->
+                        <button class="header__cta" id="headerCtaBtn">
+                            Оставить заявку
+                        </button>
                     </div>
                 </div>
+
+                <!-- Бургер-меню -->
+                <button
+                    class="header__burger"
+                    id="burgerBtn"
+                    aria-label="Открыть меню"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-        </section>
+        </header>
+        <!-- ==================== ПЛАВАЮЩАЯ КНОПКА ЗВОНКА ==================== -->
+        <a
+            href="tel:+78432112202"
+            class="floating-phone"
+            id="floatingPhone"
+            aria-label="Заказать звонок"
+        >
+            <img
+                src="images/phone.png"
+                alt="Телефон"
+                class="floating-phone__icon"
+            />
+        </a>
 
-        <!-- Секция 2: О нас -->
-        <section class="about" id="about">
-            <div class="container">
-                <h2 class="section-title">О нас</h2>
-                <p class="section-subtitle">Кросс-медийное рекламное агентство «Меркурий»</p>
-                <p class="about__mission">Превращаем идеи в яркие рекламные кампании, которые работают на результат</p>
-                
-                <!-- Наши принципы -->
-                <div class="about__principles">
-                    <div class="principle-card">
-                        <div class="principle-card__icon">📋</div>
-                        <h3>Комплексный подход</h3>
-                        <p>Кампания «под ключ»: медиапланирование → поиск площадок → креатив → размещение → контроль → отчётность</p>
-                    </div>
-                    <div class="principle-card">
-                        <div class="principle-card__icon">⏱</div>
-                        <h3>Экономия времени</h3>
-                        <p>Берем на себя всю рутину: подготовительный этап, контакты с подрядчиками, сроки, документацию. Вы фокусируетесь на бизнесе</p>
-                    </div>
-                    <div class="principle-card">
-                        <div class="principle-card__icon">🔄</div>
-                        <h3>Гибкость</h3>
-                        <p>Подстраиваемся под бюджет и задачи: от локальных размещений до масштабных кампаний</p>
-                    </div>
-                    <div class="principle-card">
-                        <div class="principle-card__icon">📊</div>
-                        <h3>Прозрачность</h3>
-                        <p>Предоставляем детальную отчётность и метрики эффективности</p>
-                    </div>
+        <!-- ==================== ОСНОВНОЙ КОНТЕНТ ==================== -->
+        <main>
+            <!-- Секция 1: Главный экран -->
+            <section class="hero" id="hero">
+                <!-- Фоновое изображение -->
+                <div class="hero__bg">
+                    <img src="images/фон2.jpg" alt="" class="hero__bg-img" />
+                    <div class="hero__overlay"></div>
                 </div>
 
-                <!-- Ключевые цифры -->
-                <div class="about__stats">
-                    <div class="stat-item">
-                        <span class="stat-item__number">20</span>
-                        <span class="stat-item__label">лет на рынке</span>
-                        <span class="stat-item__desc">Опыт, которому доверяют</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-item__number">500+</span>
-                        <span class="stat-item__label">площадок для рекламы</span>
-                        <span class="stat-item__desc">Казань и Татарстан</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-item__number">5000+</span>
-                        <span class="stat-item__label">успешных кампаний</span>
-                        <span class="stat-item__desc">Реализованных проектов</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-item__number">90%</span>
-                        <span class="stat-item__label">клиентов возвращаются</span>
-                        <span class="stat-item__desc">Постоянные партнёры</span>
-                    </div>
-                </div>
+                <div class="container hero__container">
+                    <div class="hero__content">
+                        <h1 class="hero__title">
+                            РА <span class="hero__accent">«Меркурий»</span> -
+                            рекламное агентство полного цикла в Казани
+                        </h1>
 
-                <!-- Как мы работаем -->
-                <div class="about__process">
-                    <h3 class="about__process-title">Как мы работаем</h3>
-                    <div class="process-steps">
-                        <div class="process-step">
-                            <span class="process-step__number">1</span>
-                            <h4>Консультация</h4>
-                            <p>Вы формулируете задачу, мы предлагаем стратегию</p>
-                        </div>
-                        <div class="process-step">
-                            <span class="process-step__number">2</span>
-                            <h4>Медиапланирование</h4>
-                            <p>Подбираем каналы и площадки под ваш бюджет и ЦА</p>
-                        </div>
-                        <div class="process-step">
-                            <span class="process-step__number">3</span>
-                            <h4>Креатив</h4>
-                            <p>Разрабатываем макеты, сценарии, тексты</p>
-                        </div>
-                        <div class="process-step">
-                            <span class="process-step__number">4</span>
-                            <h4>Размещение</h4>
-                            <p>Запускаем кампанию на выбранных площадках</p>
-                        </div>
-                        <div class="process-step">
-                            <span class="process-step__number">5</span>
-                            <h4>Контроль</h4>
-                            <p>Отслеживаем показатели, корректируем при необходимости</p>
-                        </div>
-                        <div class="process-step">
-                            <span class="process-step__number">6</span>
-                            <h4>Отчётность</h4>
-                            <p>Предоставляем детализацию по охвату, конверсии, ROI</p>
-                        </div>
-                    </div>
-                </div>
+                        <p class="hero__subtitle">
+                            Используем комбинацию различных каналов
+                            коммуникации:
+                        </p>
 
-                <!-- Почему выбирают нас (ОБНОВЛЁННЫЙ СТИЛЬ - как "Как мы работаем") -->
-                <div class="about__why">
-                    <h3 class="about__why-title">Почему выбирают нас</h3>
-                    <div class="why-grid">
-                        <div class="why-card">
-                            <span class="why-card__icon">🤝</span>
-                            <h4>Прямые договоры</h4>
-                            <p>500+ площадок в Казани и Татарстане</p>
-                        </div>
-                        <div class="why-card">
-                            <span class="why-card__icon">📅</span>
-                            <h4>Гибкие решения</h4>
-                            <p>Под любой бюджет — от 2 недель до года</p>
-                        </div>
-                        <div class="why-card">
-                            <span class="why-card__icon">🔗</span>
-                            <h4>Кросс-медиа</h4>
-                            <p>Каждый канал усиливает другой</p>
-                        </div>
-                        <div class="why-card">
-                            <span class="why-card__icon">📊</span>
-                            <h4>Отчётность</h4>
-                            <p>Детальная с метриками эффективности</p>
-                        </div>
-                        <div class="why-card">
-                            <span class="why-card__icon">🎯</span>
-                            <h4>Полный спектр</h4>
-                            <p>Услуг — от креатива до аналитики</p>
-                        </div>
-                    </div>
-                    <p class="about__why-cta">Освободите время для бизнеса — доверьте рекламу профессионалам!</p>
-                    <a href="services.html" class="btn btn--primary btn--large">Выбрать услуги</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция: География работы -->
-        <section class="geo-section" id="geo">
-            <div class="container">
-                <h2 class="section-title">География работы</h2>
-                <p class="section-subtitle">Работаем с клиентами из любого региона: размещаем рекламу в Казани под ваши задачи</p>
-                
-                <div class="geo-wrapper">
-                    <!-- Карта России с метками -->
-                    <div class="geo-map">
-                        <div class="geo-map__container">
-                            <!-- Ваша карта как фон -->
-                            <div class="geo-map__image">
-                                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ad48ce1f74e27ad62427040ae2b5c013aadb3b943209fdf264d22f61ccf97b726&amp;width=517&amp;height=333&amp;lang=ru_RU&amp;scroll=true"></script>
-                            </div>
-                            
-                            <!-- Легенда -->
-                            <div class="geo-map__legend">
-                                <div class="geo-map__legend-item">
-                                    <span class="geo-map__legend-dot geo-map__legend-dot--main"></span>
-                                    <span>Офлайн-размещение (билборды, метро, ТЦ)</span>
-                                </div>
-                                <div class="geo-map__legend-item">
-                                    <span class="geo-map__legend-dot geo-map__legend-dot--digital"></span>
-                                    <span>Digital-кампании (Яндекс Директ, SmartTV)</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Информация о регионах -->
-                    <div class="geo-info">
-                        <div class="geo-info__card">
-                            <div class="geo-info__icon">📍</div>
-                            <h3>Казань и Татарстан</h3>
-                            <p>Полный спектр офлайн-услуг: билборды, цифровые экраны, реклама в лифтах, ТЦ, кинотеатрах, метро</p>
-                            <ul class="geo-info__list">
-                                <li>✅ 500+ площадок</li>
-                                <li>✅ Прямые договоры</li>
-                                <li>✅ Монтаж и контроль</li>
+                        <div class="hero__features-wrapper">
+                            <ul class="hero__features">
+                                <li>
+                                    <a
+                                        href="services.html#outdoor"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span
+                                        >Наружная реклама
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href="services.html#elevators"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span>Реклама
+                                        в лифтах
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href="services.html#media"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span>Реклама
+                                        в СМИ
+                                    </a>
+                                </li>
+                            </ul>
+                            <ul class="hero__features">
+                                <li>
+                                    <a
+                                        href="services.html#digital"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span
+                                        >Digital-реклама
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href="services.html#indoor"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span
+                                        >Indoor-реклама
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href="services.html#transit"
+                                        class="hero__feature-item"
+                                    >
+                                        <span class="feature-dot"></span>Реклама
+                                        на транспорте
+                                    </a>
+                                </li>
                             </ul>
                         </div>
-                        
-                        <div class="geo-info__card">
-                            <div class="geo-info__icon">💻</div>
-                            <h3>Все регионы РФ</h3>
-                            <p>Digital-продвижение без географических границ: Яндекс Директ, SmartTV, Яндекс Карты</p>
-                            <ul class="geo-info__list">
-                                <li>✅ Таргетинг по регионам</li>
-                                <li>✅ Онлайн-отчётность</li>
-                                <li>✅ Работаем удалённо</li>
-                            </ul>
+
+                        <div class="hero__description">
+                            <p class="hero__description-text">
+                                Комплексные рекламные решения для бизнеса, чтобы
+                                ваш бренд увидели, запомнили и выбрали
+                            </p>
+                        </div>
+
+                        <div class="hero__mix-info">
+                            <p class="hero__mix-text">
+                                Для вашего удобства мы собрали все самое
+                                необходимое для максимального присутствия в
+                                выбранной локации.
+                            </p>
+                            <p class="hero__mix-text">
+                                Рекламный микс-пакет, где современные
+                                Digital-технологии дополняют традиционные
+                                рекламные форматы.
+                            </p>
+                        </div>
+
+                        <div class="hero__buttons">
+                            <a href="packages.html" class="btn btn--primary"
+                                >Локальный 360°</a
+                            >
                         </div>
                     </div>
                 </div>
-                
-                <!-- CTA под картой -->
-                <div class="geo-cta">
-                    <p class="geo-cta__text">Работаем с клиентами из любого региона: размещаем рекламу в Казани под ваши задачи</p>
-                    <button class="btn btn--primary" id="geoContactBtn">Обсудить проект</button>
+            </section>
+
+            <!-- Секция 2: О нас -->
+            <section class="about" id="about">
+                <div class="container">
+                    <h2 class="section-title">О нас</h2>
+                    <p class="section-subtitle">
+                        Кросс-медийное рекламное агентство «Меркурий»
+                    </p>
+                    <div class="about__content">
+                        <div class="about__text">
+                            <p class="about__mission">
+                                С 2006 года наше рекламное агентство в Казани
+                                помогает бизнесу быть заметным и увеличивать
+                                продажи. За <strong>20 лет</strong> работы мы
+                                стали уверенными региональными экспертами.
+                            </p>
+                            <p class="about__mission-sub">
+                                Глубокое знание локального рынка и проверенных
+                                площадок позволяет нам предлагать клиентам
+                                максимально эффективные рекламные решения с
+                                измеримым результатом и оптимальным
+                                распределением бюджета.
+                            </p>
+                            <div class="about__highlight">
+                                Превращаем идеи в яркие рекламные кампании,
+                                которые работают на результат.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Наши принципы -->
+                    <div class="about__principles">
+                        <div class="principle-card">
+                            <div class="principle-card__icon">📋</div>
+                            <h3>Комплексный подход</h3>
+                            <p>
+                                Кампания «под ключ»: медиапланирование → поиск
+                                площадок → креатив → размещение → контроль →
+                                отчётность
+                            </p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-card__icon">⏱</div>
+                            <h3>Экономия времени</h3>
+                            <p>
+                                Берем на себя всю рутину: подготовительный этап,
+                                контакты с подрядчиками, сроки, документацию. Вы
+                                фокусируетесь на бизнесе
+                            </p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-card__icon">🔄</div>
+                            <h3>Гибкость</h3>
+                            <p>
+                                Подстраиваемся под бюджет и задачи: от локальных
+                                размещений до масштабных кампаний
+                            </p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-card__icon">📊</div>
+                            <h3>Прозрачность</h3>
+                            <p>
+                                Предоставляем детальную отчётность и метрики
+                                эффективности
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ключевые цифры -->
+                    <div class="stats-ticker">
+                        <div class="stats-ticker__track">
+                            <div class="stat-item">
+                                <span class="stat-item__number">20</span>
+                                <span class="stat-item__label"
+                                    >лет на рынке</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Опыт, которому доверяют</span
+                                >
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-item__number">500+</span>
+                                <span class="stat-item__label"
+                                    >площадок для рекламы</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Казань и Татарстан</span
+                                >
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-item__number">5000+</span>
+                                <span class="stat-item__label"
+                                    >успешных кампаний</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Реализованных проектов</span
+                                >
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-item__number">90%</span>
+                                <span class="stat-item__label"
+                                    >клиентов возвращаются</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Постоянные партнёры</span
+                                >
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-item__number">20</span>
+                                <span class="stat-item__label"
+                                    >лет на рынке</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Опыт, которому доверяют</span
+                                >
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-item__number">500+</span>
+                                <span class="stat-item__label"
+                                    >площадок для рекламы</span
+                                >
+                                <span class="stat-item__desc"
+                                    >Казань и Татарстан</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Как мы работаем -->
+                    <div class="about__process">
+                        <h3 class="about__process-title">Как мы работаем</h3>
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <span class="process-step__number">1</span>
+                                <h4>Заявка и консультация</h4>
+                                <p>
+                                    Вы формулируете задачу, мы проводим глубокий
+                                    анализ и предлагаем эффективную стратегию.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">2</span>
+                                <h4>Медиапланирование</h4>
+                                <p>
+                                    Подбираем оптимальные рекламные каналы и
+                                    площадки под ваш бюджет и целевую аудиторию.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">3</span>
+                                <h4>Креатив и согласование</h4>
+                                <p>
+                                    Согласовываем готовые материалы, а при
+                                    необходимости разрабатываем макеты и
+                                    сценарии с нуля.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">4</span>
+                                <h4>Документы и оплата</h4>
+                                <p>
+                                    Оперативно подписываем договор и выставляем
+                                    счета. Работаем официально и прозрачно.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">5</span>
+                                <h4>Размещение</h4>
+                                <p>
+                                    Запускаем рекламную кампанию на выбранных
+                                    площадках точно в согласованные сроки.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">6</span>
+                                <h4>Контроль и оптимизация</h4>
+                                <p>
+                                    Внимательно отслеживаем показатели в ходе
+                                    кампании и вносим корректировки для лучшего
+                                    результата.
+                                </p>
+                            </div>
+
+                            <div class="process-step">
+                                <span class="process-step__number">7</span>
+                                <h4>Отчётность</h4>
+                                <p>
+                                    Предоставляем фотофиксацию, эфирные справки
+                                    и детальные отчеты по итогам размещения.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Почему выбирают нас (ОБНОВЛЁННЫЙ СТИЛЬ - как "Как мы работаем") -->
+                    <div class="about__why">
+                        <h3 class="about__why-title">Почему выбирают нас</h3>
+                        <div class="why-grid">
+                            <div class="why-card">
+                                <div class="why-card__icon">🎯</div>
+                                <h4>Гибкость</h4>
+                                <p>
+                                    Подстраиваемся под бюджет и задачи: от
+                                    локальных размещений до масштабных кампаний.
+                                </p>
+                            </div>
+
+                            <div class="why-card">
+                                <div class="why-card__icon">⏱</div>
+                                <h4>Экономия времени</h4>
+                                <p>
+                                    Берем на себя всю рутину: подбор площадок,
+                                    контакты с подрядчиками, контроль и
+                                    документы. Вы фокусируетесь на бизнесе.
+                                </p>
+                            </div>
+
+                            <div class="why-card">
+                                <div class="why-card__icon">🔗</div>
+                                <h4>Интеграция</h4>
+                                <p>
+                                    Создаём кросс-медийные кампании, в которых
+                                    каждый рекламный канал эффективно усиливает
+                                    другой.
+                                </p>
+                            </div>
+
+                            <div class="why-card">
+                                <div class="why-card__icon">🌍</div>
+                                <h4>Охват</h4>
+                                <p>
+                                    Работаем с клиентами по всей России —
+                                    эффективно размещаем вашу рекламу в Казани и
+                                    Татарстане.
+                                </p>
+                            </div>
+
+                            <div class="why-card">
+                                <div class="why-card__icon">🔄</div>
+                                <h4>Полный цикл</h4>
+                                <p>
+                                    Сопровождаем проект на всех этапах: от
+                                    разработки стратегии и дизайна до запуска и
+                                    глубокой аналитики.
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="about__why-cta">
+                            Освободите время для бизнеса — доверьте рекламу
+                            профессионалам!
+                        </p>
+                        <a
+                            href="services.html"
+                            class="btn btn--primary btn--large"
+                            >Выбрать услуги</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================== МОДАЛЬНОЕ ОКНО КОНТАКТОВ ==================== -->
+            <div class="modal" id="geoContactModal">
+                <div class="modal__overlay" id="geoContactModalOverlay"></div>
+                <div class="modal__content">
+                    <button
+                        class="modal__close"
+                        id="geoContactClose"
+                        aria-label="Закрыть"
+                    >
+                        &times;
+                    </button>
+                    <h2 class="modal__title">Обсудить проект</h2>
+                    <p class="modal__subtitle">
+                        Оставьте заявку — мы свяжемся с вами в течение 1 часа
+                    </p>
+                    <form id="geoContactForm" class="form">
+                        <div class="form__group">
+                            <label for="geoName">Имя*</label>
+                            <input
+                                type="text"
+                                id="geoName"
+                                name="name"
+                                required
+                                placeholder="Как к вам обращаться"
+                            />
+                        </div>
+                        <div class="form__group">
+                            <label for="geoCompany">Компания</label>
+                            <input
+                                type="text"
+                                id="geoCompany"
+                                name="company"
+                                placeholder="Название организации"
+                            />
+                        </div>
+                        <div class="form__group">
+                            <label for="geoPhone">Телефон*</label>
+                            <input
+                                type="tel"
+                                id="geoPhone"
+                                name="phone"
+                                required
+                                placeholder="+7 (___) ___-__-__"
+                            />
+                        </div>
+                        <div class="form__group">
+                            <label for="geoEmail">E-mail</label>
+                            <input
+                                type="email"
+                                id="geoEmail"
+                                name="email"
+                                placeholder="Куда отправить предложение"
+                            />
+                        </div>
+                        <div class="form__group">
+                            <label for="geoRegion">Регион</label>
+                            <select id="geoRegion" name="region">
+                                <option value="">Выберите регион</option>
+                                <option value="kazan">
+                                    Казань и Татарстан
+                                </option>
+                                <option value="moscow">Москва и МО</option>
+                                <option value="spb">Санкт-Петербург</option>
+                                <option value="other">Другой регион РФ</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="geoMessage">Комментарий</label>
+                            <textarea
+                                id="geoMessage"
+                                name="message"
+                                placeholder="Опишите вашу задачу, бюджет, сроки..."
+                            ></textarea>
+                        </div>
+                        <button
+                            type="submit"
+                            class="btn btn--primary btn--full"
+                        >
+                            Отправить заявку
+                        </button>
+                    </form>
+                    <div class="modal__contacts">
+                        <p>Или свяжитесь напрямую:</p>
+                        <a href="tel:+78432112202" class="modal__phone"
+                            >+7 (843) 211-22-02</a
+                        >
+                        <a href="mailto:mrc.ra@yandex.ru" class="modal__email"
+                            >mrc.ra@yandex.ru</a
+                        >
+                    </div>
                 </div>
             </div>
-        </section>
+            <!-- Секция 3: Портфолио -->
+            <section class="portfolio" id="portfolio">
+                <div class="container">
+                    <h2 class="section-title">Портфолио</h2>
+                    <p class="section-subtitle">
+                        Примеры наших работ и видеопродакшн
+                    </p>
 
-        <!-- ==================== МОДАЛЬНОЕ ОКНО КОНТАКТОВ ==================== -->
-        <div class="modal" id="geoContactModal">
-            <div class="modal__overlay" id="geoContactModalOverlay"></div>
+                    <!-- Видеопродакшн -->
+                    <div class="portfolio__video-section">
+                        <h3 class="portfolio__section-title">Видеопродакшн</h3>
+
+                        <div class="video-container">
+                            <iframe
+                                width="720"
+                                height="405"
+                                src="https://rutube.ru/play/embed/43f6cb42eaa62d3563495e9b03791ae3/"
+                                style="border: none"
+                                allow="clipboard-write; autoplay"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <a
+                            href="https://rutube.ru/channel/24765404/"
+                            target="_blank"
+                            class="btn btn--outline"
+                        >
+                            📺 Смотреть все видео на RuTube
+                        </a>
+                    </div>
+
+                    <!-- Слайдер кейсов (С АВТО-ПРОКРУТКОЙ) -->
+                    <div class="portfolio-ticker">
+                        <div class="portfolio-ticker__track">
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/Арбузова.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Вишневского.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Декабристов.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Казань_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Казань_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Казань_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Казань_4.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Тандем.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Челны_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Челны_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/Чистопольская.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 11
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Международная сеть лабораторий</h4>
+                                    <p>
+                                        Размещение рекламы на медиа-фасадах и
+                                        билбордах.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/2/Делимобиль_digital-ББ_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/2/Делимобиль_digital-МФ_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/2/Делимобиль_digital-экран2_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/2/Делимобиль_digital-экран_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 4
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сервис аренды автомобилей</h4>
+                                    <p>
+                                        Размещение рекламы на Digital-экранах и
+                                        медиа-фасадах в Уфе
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/3/Летай_ББ_Казань_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_ББ_Казань_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_ББ_Челны_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_ББ_Челны_4.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/3/Летай_Малый формат_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_Малый формат_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_Малый формат_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_МФ_Арбузова.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/3/Летай_МФ_Вишневского_.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/3/Летай_МФ_Сибирский тракт.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 10
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>
+                                        Телекоммуникационная компания,
+                                        универсальный оператор связ
+                                    </h4>
+                                    <p>
+                                        Размещение рекламы на медиафасадах,
+                                        билбордах, малом формате в Казани и
+                                        Набережных Челнах
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_4.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_5.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_7.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_8.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_ББ_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/4/Унистрой_МалФорм_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_МалФорм_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_МалФорм_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/4/Унистрой_МалФорм_6.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 12
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>
+                                        Федеральный девелопер, строительная
+                                        компания
+                                    </h4>
+                                    <p>
+                                        Размещение рекламы на билбордах и малом
+                                        формате в Казани и Уфе
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/5/ТТС_АЗС_Оренбург.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_АЗС_Уфа.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_МФ_Казань.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_МФ_ЧБ.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/5/ТТС_размещениие в кинотеатре.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_ТРК Волжский_Чб.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_ТРЦ Мадагаскар_Чб.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_ТРЦ МТВ_Чб.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/5/ТТС_ТЦ Парк Хаус_экспонирование авто.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/5/ТТС_фитнес-клуб.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 10
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сеть автосалонов</h4>
+                                    <p>
+                                        Размещение на ТВ, билбордах,
+                                        медиа-фасадах, в кинотеатрах,
+                                        фитнес-клубах, АЗС, торговых центрах в
+                                        Казани, Уфе, Чебоксарах, Стерлитамаке
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/6/ГруппаДар_АЗС_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_4.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_5.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_6.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_7.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_8+.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_9.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/6/ГруппаДар_ББ_РТ_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 11
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>
+                                        Девелопер, застройщик. Участки и дома в
+                                        8 коттеджных комплексах
+                                    </h4>
+                                    <p>
+                                        Размещение рекламы на билбордах и
+                                        нестандартных конструкциях в Казани,
+                                        Набережных Челнах и Нижнекамске
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/7/1С.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/7/1С_БО.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/7/1С_деск.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 3
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Дистрибьютор 1С</h4>
+                                    <p>
+                                        Рекламная поддержка конференции -
+                                        размещение на интернет-площадках и
+                                        радиостанциях
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/9/Zenden_1.jpeg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/9/Zenden_2.jpeg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/9/Zenden_3.jpeg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 3
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сеть магазинов обуви</h4>
+                                    <p>Размещение рекламы в вагонах метро</p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/10/Би-Би_лифты_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/10/Би-Би_лифты_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/10/Би-Би_лифты_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 3
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сеть магазинов автозапчастей</h4>
+                                    <p>
+                                        Размещение рекламы в лифтах и на
+                                        билбордах в Казани
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/11/Волга-Волга_Эфир.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 1
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Теплоходная компания</h4>
+                                    <p>
+                                        Размещение рекламы на федеральных и региональных телеканалах
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/12/Корд_ББ_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/12/Корд_ББ_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/12/Корд_ББ_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/12/Корд_рассылка.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/12/Корд_рассылка_.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 5
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сеть салонов оптики</h4>
+                                    <p>
+                                        Размещение рекламы на билбордах, рассылка по почтовым ящикам
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/13/Пегас_ББ.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/13/Пегас_мост_Ибрагимова.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/13/Пегас_мост_Копылова-Декабристов.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/13/Пегас_мост_Сибирский тракт.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/13/Пегас_МФ.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 5
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Федеральный туроператор</h4>
+                                    <p>
+                                        Размещение рекламы на билбордах, медиа-фасадах, эстакадах 
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="slider-card portfolio-item">
+                                <div class="case-slider">
+                                    <div class="case-slider__track">
+                                        <img
+                                            src="images/cases/14/Ситилинк_ББ_1.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/14/Ситилинк_ББ_2.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/14/Ситилинк_ББ_3.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/14/Ситилинк_ББ_4.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+
+                                        <img
+                                            src="images/cases/14/Ситилинк_ББ_5.jpg"
+                                            alt="Дом Культуры 1"
+                                        />
+                                    </div>
+                                    <button
+                                        class="case-slider__btn prev"
+                                        onclick="moveCaseSlider(this, -1)"
+                                    >
+                                        &#10094;
+                                    </button>
+                                    <button
+                                        class="case-slider__btn next"
+                                        onclick="moveCaseSlider(this, 1)"
+                                    >
+                                        &#10095;
+                                    </button>
+                                    <div class="case-slider__counter">
+                                        1 / 5
+                                    </div>
+                                </div>
+                                <div class="slider-card__content">
+                                    <h4>Сеть магазинов цифровой и бытовой техники</h4>
+                                    <p>
+                                        Размещение рекламы на билбордах
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 4: Клиенты -->
+            <section class="clients" id="clients">
+                <div class="container">
+                    <h2 class="section-title">Нам доверяют</h2>
+
+                    <!-- Бесконечная карусель -->
+                    <div class="clients__carousel">
+                        <div class="clients__track">
+                            <!-- Оригинальные логотипы -->
+                            <img
+                                src="images/лента.jpg"
+                                alt="Лента"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/эссен.jpg"
+                                alt="Эссен"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/ларес.jpg"
+                                alt="Ларес"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/луидор.jpg"
+                                alt="Луидор"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/посуда центр.jpg"
+                                alt="Посуда Центр"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/гемотест.jpg"
+                                alt="Гемотест"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/бахетле.jpg"
+                                alt="Бахетле"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/мицубиши.jpg"
+                                alt="Мицубиши"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/эльдорадо.jpg"
+                                alt="Эльдорадо"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/дт.jpg"
+                                alt="Детский Мир"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого ситилаб.jpg"
+                                alt="ситилаб"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/уникс.png"
+                                alt="уникс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/идб.jpg"
+                                alt="Иль де ботэ"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кнауф.jpg"
+                                alt="кнауф"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кларанс.jpg"
+                                alt="кларанс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/колеса даром.jpg"
+                                alt="колеса даром"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого надо!инфо.jpg"
+                                alt="надо!"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/шкода.jpg"
+                                alt="шкода"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого новикомбанк.jpg"
+                                alt="новикомбанк"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/би-би.jpg"
+                                alt="би-би"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/ттс.jpg"
+                                alt="ттс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/тез тур.jpg"
+                                alt="тез-тур"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кензо.jpg"
+                                alt="кензо"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/wella.jpg"
+                                alt="велла"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/герлен.jpg"
+                                alt="герлен"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/сваровски.jpg"
+                                alt="сваровски"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/рг.jpg"
+                                alt="рив гош"
+                                class="clients__logo"
+                            />
+
+                            <!-- Дубликаты для бесконечной прокрутки -->
+                            <img
+                                src="images/лента.jpg"
+                                alt="Лента"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/эссен.jpg"
+                                alt="Эссен"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/ларес.jpg"
+                                alt="Ларес"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/луидор.jpg"
+                                alt="Луидор"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/посуда центр.jpg"
+                                alt="Посуда Центр"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/гемотест.jpg"
+                                alt="Гемотест"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/бахетле.jpg"
+                                alt="Бахетле"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/мицубиши.jpg"
+                                alt="Мицубиши"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/эльдорадо.jpg"
+                                alt="Эльдорадо"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/дт.jpg"
+                                alt="Детский Мир"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого ситилаб.jpg"
+                                alt="ситилаб"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/уникс.png"
+                                alt="уникс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/идб.jpg"
+                                alt="Иль де ботэ"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кнауф.jpg"
+                                alt="кнауф"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кларанс.jpg"
+                                alt="кларанс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/колеса даром.jpg"
+                                alt="колеса даром"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого надо!инфо.jpg"
+                                alt="надо!"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/шкода.jpg"
+                                alt="шкода"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/лого новикомбанк.jpg"
+                                alt="новикомбанк"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/би-би.jpg"
+                                alt="би-би"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/ттс.jpg"
+                                alt="ттс"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/тез тур.jpg"
+                                alt="тез-тур"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/кензо.jpg"
+                                alt="кензо"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/wella.jpg"
+                                alt="велла"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/герлен.jpg"
+                                alt="герлен"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/сваровски.jpg"
+                                alt="сваровски"
+                                class="clients__logo"
+                            />
+                            <img
+                                src="images/рг.jpg"
+                                alt="рив гош"
+                                class="clients__logo"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секция 5: Контакты -->
+            <section class="contacts" id="contacts">
+                <div class="container">
+                    <div class="contacts__header">
+                        <h2 class="contacts__title">Готовы начать?</h2>
+                        <p class="contacts__subtitle">
+                            Оставьте заявку и мы свяжемся с вами в ближайшее
+                            время.<br />
+                            Обсудим ваши цели и предложим лучшее решение
+                        </p>
+                    </div>
+
+                    <div class="contacts__wrapper">
+                        <!-- Левая колонка: Контактная информация -->
+                        <div class="contacts__info">
+                            <div class="contact-block">
+                                <div class="contact-block__icon">📞</div>
+                                <div class="contact-block__content">
+                                    <h3>Телефон</h3>
+                                    <a
+                                        href="tel:+78432112202"
+                                        class="contact-block__phone"
+                                        >+7 (843) 211-22-02</a
+                                    >
+                                    <p class="contact-block__note">
+                                        Звоните в рабочее время
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-block">
+                                <div class="contact-block__icon">✉</div>
+                                <div class="contact-block__content">
+                                    <h3>Email</h3>
+                                    <a
+                                        href="mailto:mrc.ra@yandex.ru"
+                                        class="contact-block__email"
+                                        >mrc.ra@yandex.ru</a
+                                    >
+                                    <p class="contact-block__note">
+                                        Отвечаем в течение 1 часа
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Карта Google Maps -->
+                            <!-- <div class="contacts__map">
+                                <iframe
+                                    src="https://yandex.ru/map-widget/v1/?um=constructor%3Aaa2b0a77a1a5f39dc5223526a4fdf3a6846b86fe06de9feb3ebe4f254f488746&amp;source=constructor"
+                                    frameborder="0"
+                                    width="100%"
+                                    height="300"
+                                    style="border: 0; border-radius: 10px"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                >
+                                </iframe>
+                            </div> -->
+                        </div>
+
+                        <!-- Правая колонка: Форма обратной связи -->
+                        <div class="contacts__form-wrapper">
+                            <div class="contacts__form-box">
+                                <h3 class="contacts__form-title">
+                                    Оставить заявку
+                                </h3>
+                                <form
+                                    id="contactForm"
+                                    class="form contacts__form"
+                                >
+                                    <div class="form__group">
+                                        <label for="contactName">Имя*</label>
+                                        <input
+                                            type="text"
+                                            id="contactName"
+                                            name="name"
+                                            required
+                                            placeholder="Как к вам обращаться"
+                                        />
+                                    </div>
+
+                                    <div class="form__group">
+                                        <label for="contactPhone"
+                                            >Телефон*</label
+                                        >
+                                        <input
+                                            type="tel"
+                                            id="contactPhone"
+                                            name="phone"
+                                            required
+                                            placeholder="+7 (___) ___-__-__"
+                                        />
+                                    </div>
+
+                                    <div class="form__group">
+                                        <label for="contactEmail">E-mail</label>
+                                        <input
+                                            type="email"
+                                            id="contactEmail"
+                                            name="email"
+                                            placeholder="Куда отправить ответ"
+                                        />
+                                    </div>
+
+                                    <div class="form__group">
+                                        <label for="contactMessage"
+                                            >Сообщение</label
+                                        >
+                                        <textarea
+                                            id="contactMessage"
+                                            name="message"
+                                            placeholder="Ваш вопрос или пожелания"
+                                        ></textarea>
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn--primary btn--full btn--large"
+                                    >
+                                        Отправить заявку
+                                    </button>
+
+                                    <p class="form__note">
+                                        Нажимая кнопку, вы соглашаетесь с
+                                        <a href="#" target="_blank"
+                                            >политикой конфиденциальности</a
+                                        >
+                                    </p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ==================== ПОДВАЛ ==================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__content">
+                    <div class="footer__logo">
+                        <img src="images/лого1.png" alt="РА Меркурий" />
+                        <p>Кросс-медийное рекламное агентство</p>
+                    </div>
+                    <div class="footer__links">
+                        <a href="index.html">Главная</a>
+                        <a href="services.html">Услуги</a>
+                        <a href="packages.html">Микс-пакеты</a>
+                        <a href="#contacts">Контакты</a>
+                    </div>
+                    <div class="footer__contacts">
+                        <a href="tel:+78432112202">+7 (843) 211-22-02</a>
+                        <a href="mailto:mrc.ra@yandex.ru">mrc.ra@yandex.ru</a>
+                    </div>
+                </div>
+                <div class="footer__copyright">
+                    <p>&copy; 2024 РА Меркурий. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ==================== МОДАЛЬНЫЕ ОКНА ==================== -->
+        <!-- Корзина -->
+        <div class="modal" id="cartModal">
+            <div class="modal__overlay" id="cartModalOverlay"></div>
             <div class="modal__content">
-                <button class="modal__close" id="geoContactClose" aria-label="Закрыть">&times;</button>
-                <h2 class="modal__title">Обсудить проект</h2>
-                <p class="modal__subtitle">Оставьте заявку — мы свяжемся с вами в течение 1 часа</p>
-                <form id="geoContactForm" class="form">
+                <button
+                    class="modal__close"
+                    id="cartClose"
+                    aria-label="Закрыть"
+                >
+                    &times;
+                </button>
+                <h2 class="modal__title">Корзина услуг</h2>
+                <div id="cartItems" class="cart-items">
+                    <p class="cart-items__empty">Корзина пуста</p>
+                </div>
+                <form id="cartForm" class="form cart-form">
                     <div class="form__group">
-                        <label for="geoName">Имя*</label>
-                        <input type="text" id="geoName" name="name" required placeholder="Как к вам обращаться">
+                        <label for="cartName">Имя*</label>
+                        <input type="text" id="cartName" name="name" required />
                     </div>
                     <div class="form__group">
-                        <label for="geoCompany">Компания</label>
-                        <input type="text" id="geoCompany" name="company" placeholder="Название организации">
+                        <label for="cartCompany">Компания*</label>
+                        <input
+                            type="text"
+                            id="cartCompany"
+                            name="company"
+                            required
+                        />
                     </div>
                     <div class="form__group">
-                        <label for="geoPhone">Телефон*</label>
-                        <input type="tel" id="geoPhone" name="phone" required placeholder="+7 (___) ___-__-__">
+                        <label for="cartPhone">Телефон*</label>
+                        <input
+                            type="tel"
+                            id="cartPhone"
+                            name="phone"
+                            required
+                            placeholder="+7 (___) ___-__-__"
+                        />
                     </div>
                     <div class="form__group">
-                        <label for="geoEmail">E-mail</label>
-                        <input type="email" id="geoEmail" name="email" placeholder="Куда отправить предложение">
+                        <label for="cartEmail">E-mail</label>
+                        <input type="email" id="cartEmail" name="email" />
                     </div>
                     <div class="form__group">
-                        <label for="geoRegion">Регион</label>
-                        <select id="geoRegion" name="region">
-                            <option value="">Выберите регион</option>
-                            <option value="kazan">Казань и Татарстан</option>
-                            <option value="moscow">Москва и МО</option>
-                            <option value="spb">Санкт-Петербург</option>
-                            <option value="other">Другой регион РФ</option>
+                        <label for="cartBudget">Примерный бюджет</label>
+                        <select id="cartBudget" name="budget">
+                            <option value="">Не выбрано</option>
+                            <option value="50000-100000">
+                                50 000 - 100 000 руб
+                            </option>
+                            <option value="100000-300000">
+                                100 000 - 300 000 руб
+                            </option>
+                            <option value="300000-500000">
+                                300 000 - 500 000 руб
+                            </option>
+                            <option value="500000+">от 500 000 руб</option>
                         </select>
                     </div>
                     <div class="form__group">
-                        <label for="geoMessage">Комментарий</label>
-                        <textarea id="geoMessage" name="message" placeholder="Опишите вашу задачу, бюджет, сроки..."></textarea>
+                        <label for="cartComment">Комментарий</label>
+                        <textarea
+                            id="cartComment"
+                            name="comment"
+                            placeholder="Пожелания по кампании"
+                        ></textarea>
                     </div>
-                    <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Отправить на просчёт
+                    </button>
                 </form>
-                <div class="modal__contacts">
-                    <p>Или свяжитесь напрямую:</p>
-                    <a href="tel:+78432112202" class="modal__phone">+7 (843) 211-22-02</a>
-                    <a href="mailto:media-mteh@yandex.ru" class="modal__email">media-mteh@yandex.ru</a>
-                </div>
             </div>
         </div>
-        <!-- Секция 3: Портфолио -->
-        <section class="portfolio" id="portfolio">
-            <div class="container">
-                <h2 class="section-title">Портфолио</h2>
-                <p class="section-subtitle">Примеры наших работ и видеопродакшн</p>
-                
-                <!-- Видеопродакшн -->
-                <div class="portfolio__video-section">
-                    <h3 class="portfolio__section-title">Видеопродакшн</h3>
-                    <div class="video-container">
-                        <a href="https://rutube.ru/channel/24765404/" target="_blank">
-                            <img src="images/video.jpg" alt="Видеопродакшн" class="video-container__img">
-                        </a>
+
+        <!-- Заявка -->
+        <div class="modal" id="contactModal">
+            <div class="modal__overlay" id="contactModalOverlay"></div>
+            <div class="modal__content">
+                <button
+                    class="modal__close"
+                    id="contactClose"
+                    aria-label="Закрыть"
+                >
+                    &times;
+                </button>
+                <h2 class="modal__title">Оставить заявку</h2>
+                <form id="headerContactForm" class="form">
+                    <div class="form__group">
+                        <label for="headerName">Имя*</label>
+                        <input
+                            type="text"
+                            id="headerName"
+                            name="name"
+                            required
+                        />
                     </div>
-                    <a href="https://rutube.ru/channel/24765404/" target="_blank" class="btn btn--outline">
-                        📺 Смотреть все видео на RuTube
-                    </a>
-                </div>
-
-                <!-- Слайдер кейсов (С АВТО-ПРОКРУТКОЙ) -->
-                <div class="portfolio__slider-section">
-                    <h3 class="portfolio__section-title">Наши кейсы</h3>
-                    <p class="portfolio__slider-desc">Контекстная реклама и размещение</p>
-                    
-                    <div class="slider-wrapper">
-                        <div class="slider-track" id="sliderTrack">
-                            <!-- Кейс 1 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/домкультуры (2).jpg" alt="Дом Культуры">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Дом Культуры</h4>
-                                    <p>Фирменный стиль для ландшафтной компании</p>
-                                </div>
-                            </div>
-
-                            <!-- Кейс 2 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/дом падишах.jpg" alt="Дом Падишах">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Дом Падишах</h4>
-                                    <p>Фирменный стиль</p>
-                                </div>
-                            </div>
-
-                            <!-- Кейс 3 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/ларес2.jpg" alt="Ларес">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Ларес</h4>
-                                    <p>Магазин товаров для дома — макет плаката</p>
-                                </div>
-                            </div>
-
-                            <!-- Кейс 4 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/триумф_овертайм.jpg" alt="Триумф">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Триумф</h4>
-                                    <p>Ледовый дворец, кафе-бар — логотип и вывеска</p>
-                                </div>
-                            </div>
-
-                            <!-- Кейс 5 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/новый город-crop-u24852.jpg" alt="Новый Город">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Новый Город</h4>
-                                    <p>Агентство недвижимости — фирменный стиль</p>
-                                </div>
-                            </div>
-
-                            <!-- Кейс 6 -->
-                            <div class="slider-card">
-                                <div class="slider-card__img">
-                                    <img src="images/саламандер_баден (2)-crop-u24884.jpg" alt="Саламандер">
-                                </div>
-                                <div class="slider-card__content">
-                                    <h4>Саламандер, Баден</h4>
-                                    <p>Магазины обуви — макеты, оформление витрин</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Кнопки управления -->
-                        <div class="slider-controls">
-                            <button class="slider-btn slider-btn--prev" id="sliderPrev">❮</button>
-                            <button class="slider-btn slider-btn--next" id="sliderNext">❯</button>
-                        </div>
+                    <div class="form__group">
+                        <label for="headerPhone">Телефон*</label>
+                        <input
+                            type="tel"
+                            id="headerPhone"
+                            name="phone"
+                            required
+                            placeholder="+7 (___) ___-__-__"
+                        />
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция 4: Клиенты -->
-        <section class="clients" id="clients">
-            <div class="container">
-                <h2 class="section-title">Нам доверяют</h2>
-                
-                <!-- Бесконечная карусель -->
-                <div class="clients__carousel">
-                    <div class="clients__track">
-                        <!-- Оригинальные логотипы -->
-                        <img src="images/лента.jpg" alt="Лента" class="clients__logo">
-                        <img src="images/эссен.jpg" alt="Эссен" class="clients__logo">
-                        <img src="images/ларес.jpg" alt="Ларес" class="clients__logo">
-                        <img src="images/луидор.jpg" alt="Луидор" class="clients__logo">
-                        <img src="images/посуда центр.jpg" alt="Посуда Центр" class="clients__logo">
-                        <img src="images/гемотест.jpg" alt="Гемотест" class="clients__logo">
-                        <img src="images/бахетле.jpg" alt="Бахетле" class="clients__logo">
-                        <img src="images/мицубиши.jpg" alt="Мицубиши" class="clients__logo">
-                        <img src="images/эльдорадо.jpg" alt="Эльдорадо" class="clients__logo">
-                        <img src="images/дт.jpg" alt="Детский Мир" class="clients__logo">
-                        <img src="images/лого ситилаб.jpg" alt="ситилаб" class="clients__logo">
-                        <img src="images/уникс.png" alt="уникс" class="clients__logo">
-                        <img src="images/идб.jpg" alt="Иль де ботэ" class="clients__logo">
-                        <img src="images/кнауф.jpg" alt="кнауф" class="clients__logo">
-                        <img src="images/кларанс.jpg" alt="кларанс" class="clients__logo">
-                        <img src="images/колеса даром.jpg" alt="колеса даром" class="clients__logo">
-                        <img src="images/лого надо!инфо.jpg" alt="надо!" class="clients__logo">
-                        <img src="images/шкода.jpg" alt="шкода" class="clients__logo">
-                        <img src="images/лого новикомбанк.jpg" alt="новикомбанк" class="clients__logo">
-                        <img src="images/би-би.jpg" alt="би-би" class="clients__logo">
-                        <img src="images/ттс.jpg" alt="ттс" class="clients__logo">
-                        <img src="images/тез тур.jpg" alt="тез-тур" class="clients__logo">
-                        <img src="images/кензо.jpg" alt="кензо" class="clients__logo">
-                        <img src="images/wella.jpg" alt="велла" class="clients__logo">
-                        <img src="images/герлен.jpg" alt="герлен" class="clients__logo">
-                        <img src="images/сваровски.jpg" alt="сваровски" class="clients__logo">
-                        <img src="images/рг.jpg" alt="рив гош" class="clients__logo">
-
-                        <!-- Дубликаты для бесконечной прокрутки -->
-                        <img src="images/лента.jpg" alt="Лента" class="clients__logo">
-                        <img src="images/эссен.jpg" alt="Эссен" class="clients__logo">
-                        <img src="images/ларес.jpg" alt="Ларес" class="clients__logo">
-                        <img src="images/луидор.jpg" alt="Луидор" class="clients__logo">
-                        <img src="images/посуда центр.jpg" alt="Посуда Центр" class="clients__logo">
-                        <img src="images/гемотест.jpg" alt="Гемотест" class="clients__logo">
-                        <img src="images/бахетле.jpg" alt="Бахетле" class="clients__logo">
-                        <img src="images/мицубиши.jpg" alt="Мицубиши" class="clients__logo">
-                        <img src="images/эльдорадо.jpg" alt="Эльдорадо" class="clients__logo">
-                        <img src="images/дт.jpg" alt="Детский Мир" class="clients__logo">
-                        <img src="images/лого ситилаб.jpg" alt="ситилаб" class="clients__logo">
-                        <img src="images/уникс.png" alt="уникс" class="clients__logo">
-                        <img src="images/идб.jpg" alt="Иль де ботэ" class="clients__logo">
-                        <img src="images/кнауф.jpg" alt="кнауф" class="clients__logo">
-                        <img src="images/кларанс.jpg" alt="кларанс" class="clients__logo">
-                        <img src="images/колеса даром.jpg" alt="колеса даром" class="clients__logo">
-                        <img src="images/лого надо!инфо.jpg" alt="надо!" class="clients__logo">
-                        <img src="images/шкода.jpg" alt="шкода" class="clients__logo">
-                        <img src="images/лого новикомбанк.jpg" alt="новикомбанк" class="clients__logo">
-                        <img src="images/би-би.jpg" alt="би-би" class="clients__logo">
-                        <img src="images/ттс.jpg" alt="ттс" class="clients__logo">
-                        <img src="images/тез тур.jpg" alt="тез-тур" class="clients__logo">
-                        <img src="images/кензо.jpg" alt="кензо" class="clients__logo">
-                        <img src="images/wella.jpg" alt="велла" class="clients__logo">
-                        <img src="images/герлен.jpg" alt="герлен" class="clients__logo">
-                        <img src="images/сваровски.jpg" alt="сваровски" class="clients__logo">
-                        <img src="images/рг.jpg" alt="рив гош" class="clients__logo">
+                    <div class="form__group">
+                        <label for="headerEmail">E-mail</label>
+                        <input type="email" id="headerEmail" name="email" />
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция 5: Контакты -->
-        <section class="contacts" id="contacts">
-            <div class="container">
-                <div class="contacts__header">
-                    <h2 class="contacts__title">Готовы начать?</h2>
-                    <p class="contacts__subtitle">
-                        Оставьте заявку и мы свяжемся с вами в ближайшее время.<br>
-                        Обсудим ваши цели и предложим лучшее решение
-                    </p>
-                </div>
-                
-                <div class="contacts__wrapper">
-                    <!-- Левая колонка: Контактная информация -->
-                    <div class="contacts__info">
-                        <div class="contact-block">
-                            <div class="contact-block__icon">📍</div>
-                            <div class="contact-block__content">
-                                <h3>Адрес</h3>
-                                <p>г. Казань, ул. Фатыха Амирхана, 21</p>
-                                <a href="https://maps.app.goo.gl/n5wg4bpJvHm2dEy26" target="_blank" class="contact-block__link">
-                                    Показать на карте
-                                </a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-block">
-                            <div class="contact-block__icon">📞</div>
-                            <div class="contact-block__content">
-                                <h3>Телефон</h3>
-                                <a href="tel:+78432112202" class="contact-block__phone">+7 (843) 211-22-02</a>
-                                <p class="contact-block__note">Звоните в рабочее время</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-block">
-                            <div class="contact-block__icon">✉</div>
-                            <div class="contact-block__content">
-                                <h3>Email</h3>
-                                <a href="mailto:media-mteh@yandex.ru" class="contact-block__email">media-mteh@yandex.ru</a>
-                                <p class="contact-block__note">Отвечаем в течение 1 часа</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-block">
-                            <div class="contact-block__icon">🕐</div>
-                            <div class="contact-block__content">
-                                <h3>Часы работы</h3>
-                                <p>Пн–Пт: 9:00 – 18:00</p>
-                                <p class="contact-block__note">Сб–Вс: Выходной</p>
-                            </div>
-                        </div>
-                        
-                        <!-- Карта Google Maps -->
-                        <div class="contacts__map">
-                            <iframe 
-                                src="https://yandex.ru/map-widget/v1/?um=constructor%3Aaa2b0a77a1a5f39dc5223526a4fdf3a6846b86fe06de9feb3ebe4f254f488746&amp;source=constructor" frameborder="0" 
-                                width="100%" 
-                                height="300" 
-                                style="border:0; border-radius: 10px;" 
-                                allowfullscreen="" 
-                                loading="lazy" 
-                                referrerpolicy="no-referrer-when-downgrade">
-                            </iframe>
-                        </div>
+                    <div class="form__group">
+                        <label for="headerMessage">Сообщение</label>
+                        <textarea
+                            id="headerMessage"
+                            name="message"
+                            placeholder="Ваш вопрос или пожелания"
+                        ></textarea>
                     </div>
-                    
-                    <!-- Правая колонка: Форма обратной связи -->
-                    <div class="contacts__form-wrapper">
-                        <div class="contacts__form-box">
-                            <h3 class="contacts__form-title">Оставить заявку</h3>
-                            <form id="contactForm" class="form contacts__form">
-                                <div class="form__group">
-                                    <label for="contactName">Имя*</label>
-                                    <input type="text" id="contactName" name="name" required placeholder="Как к вам обращаться">
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="contactPhone">Телефон*</label>
-                                    <input type="tel" id="contactPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="contactEmail">E-mail</label>
-                                    <input type="email" id="contactEmail" name="email" placeholder="Куда отправить ответ">
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="contactMessage">Сообщение</label>
-                                    <textarea id="contactMessage" name="message" placeholder="Ваш вопрос или пожелания"></textarea>
-                                </div>
-                                
-                                <button type="submit" class="btn btn--primary btn--full btn--large">
-                                    Отправить заявку
-                                </button>
-                                
-                                <p class="form__note">
-                                    Нажимая кнопку, вы соглашаетесь с 
-                                    <a href="#" target="_blank">политикой конфиденциальности</a>
-                                </p>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ==================== ПОДВАЛ ==================== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <div class="footer__logo">
-                    <img src="images/лого1.png" alt="РА Меркурий">
-                    <p>Кросс-медийное рекламное агентство</p>
-                </div>
-                <div class="footer__links">
-                    <a href="index.html">Главная</a>
-                    <a href="services.html">Услуги</a>
-                    <a href="packages.html">Микс-пакеты</a>
-                    <a href="#contacts">Контакты</a>
-                </div>
-                <div class="footer__contacts">
-                    <a href="tel:+78432112202">+7 (843) 211-22-02</a>
-                    <a href="mailto:media-mteh@yandex.ru">media-mteh@yandex.ru</a>
-                </div>
-            </div>
-            <div class="footer__copyright">
-                <p>&copy; 2024 РА Меркурий. Все права защищены.</p>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Отправить
+                    </button>
+                </form>
             </div>
         </div>
-    </footer>
 
-    <!-- ==================== МОДАЛЬНЫЕ ОКНА ==================== -->
-    <!-- Корзина -->
-    <div class="modal" id="cartModal">
-        <div class="modal__overlay" id="cartModalOverlay"></div>
-        <div class="modal__content">
-            <button class="modal__close" id="cartClose" aria-label="Закрыть">&times;</button>
-            <h2 class="modal__title">Корзина услуг</h2>
-            <div id="cartItems" class="cart-items">
-                <p class="cart-items__empty">Корзина пуста</p>
-            </div>
-            <form id="cartForm" class="form cart-form">
-                <div class="form__group">
-                    <label for="cartName">Имя*</label>
-                    <input type="text" id="cartName" name="name" required>
-                </div>
-                <div class="form__group">
-                    <label for="cartCompany">Компания*</label>
-                    <input type="text" id="cartCompany" name="company" required>
-                </div>
-                <div class="form__group">
-                    <label for="cartPhone">Телефон*</label>
-                    <input type="tel" id="cartPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                </div>
-                <div class="form__group">
-                    <label for="cartEmail">E-mail</label>
-                    <input type="email" id="cartEmail" name="email">
-                </div>
-                <div class="form__group">
-                    <label for="cartBudget">Примерный бюджет</label>
-                    <select id="cartBudget" name="budget">
-                        <option value="">Не выбрано</option>
-                        <option value="50000-100000">50 000 - 100 000 руб</option>
-                        <option value="100000-300000">100 000 - 300 000 руб</option>
-                        <option value="300000-500000">300 000 - 500 000 руб</option>
-                        <option value="500000+">от 500 000 руб</option>
-                    </select>
-                </div>
-                <div class="form__group">
-                    <label for="cartComment">Комментарий</label>
-                    <textarea id="cartComment" name="comment" placeholder="Пожелания по кампании"></textarea>
-                </div>
-                <button type="submit" class="btn btn--primary btn--full">Отправить на просчёт</button>
-            </form>
+        <!-- Уведомления -->
+        <div class="toast" id="toast">
+            <span class="toast__message"></span>
         </div>
-    </div>
 
-    <!-- Заявка -->
-    <div class="modal" id="contactModal">
-        <div class="modal__overlay" id="contactModalOverlay"></div>
-        <div class="modal__content">
-            <button class="modal__close" id="contactClose" aria-label="Закрыть">&times;</button>
-            <h2 class="modal__title">Оставить заявку</h2>
-            <form id="headerContactForm" class="form">
-                <div class="form__group">
-                    <label for="headerName">Имя*</label>
-                    <input type="text" id="headerName" name="name" required>
-                </div>
-                <div class="form__group">
-                    <label for="headerPhone">Телефон*</label>
-                    <input type="tel" id="headerPhone" name="phone" required placeholder="+7 (___) ___-__-__">
-                </div>
-                <div class="form__group">
-                    <label for="headerEmail">E-mail</label>
-                    <input type="email" id="headerEmail" name="email">
-                </div>
-                <div class="form__group">
-                    <label for="headerMessage">Сообщение</label>
-                    <textarea id="headerMessage" name="message" placeholder="Ваш вопрос или пожелания"></textarea>
-                </div>
-                <button type="submit" class="btn btn--primary btn--full">Отправить</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- Уведомления -->
-    <div class="toast" id="toast">
-        <span class="toast__message"></span>
-    </div>
-
-    <!-- JavaScript -->
-    <script src="js/main.js"></script>
-</body>
+        <!-- JavaScript -->
+        <script src="js/main.js"></script>
+    </body>
 </html>

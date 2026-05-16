@@ -6,7 +6,7 @@ error_reporting(E_ALL);
 ini_set('display_errors', 0);
 
 // === НАСТРОЙКИ ===
-$admin_email = 'media-mteh@yandex.ru'; // -- ПОЧТА, НА КОТОРУЮ ПРИХОДЯТ ЗАЯВКИ
+$admin_email = 'mrc.ra@yandex.ru'; // -- ПОЧТА, НА КОТОРУЮ ПРИХОДЯТ ЗАЯВКИ
 $site_name = 'Media технологии'; // -- НАЗВАНИЕ САЙТА
 $charset = 'UTF-8';
 

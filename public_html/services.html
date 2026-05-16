@@ -33,7 +33,7 @@
                                     <ul class="header__dropdown-submenu">
                                         <li><a href="services.html#outdoor">Билборды</a></li>
                                         <li><a href="services.html#outdoor">Цифровые экраны</a></li>
-                                        <li><a href="services.html#outdoor">Медиафасады</a></li>
+                                        <li><a href="services.html#outdoor"> Сити‑форматы.</a></li>
                                     </ul>
                                 </div>
                                 <div class="header__dropdown-category">
@@ -95,11 +95,9 @@
                     </li>
                     
                     <!-- Остальные пункты меню -->
-                    <li class="header__menu-item"><a href="packages.html" class="header__menu-link">Микс-пакеты</a></li>
+                    <li class="header__menu-item"><a href="packages.html" class="header__menu-link">Локальный 360°</a></li>
                     <li class="header__menu-item"><a href="index.html#about" class="header__menu-link">О нас</a></li>
                     <li class="header__menu-item"><a href="index.html#portfolio" class="header__menu-link">Портфолио</a></li>
-                    <li class="header__menu-item"><a href="index.html#clients" class="header__menu-link">Наши клиенты</a></li>
-                    <li class="header__menu-item"><a href="index.html#contacts" class="header__menu-link">Контакты</a></li>
                 </ul>
             </nav>
             
@@ -107,20 +105,28 @@
             <div class="header__right">
                 <!-- Контакты -->
                 <div class="header__contacts">
-                    <a href="tel:+78432112202" class="header__phone">
-                        <img src="images/phone_call_128.png" alt="Телефон" class="header__contacts-icon">
-                        +7 (843) 211-22-02
-                    </a>
+                    <div class="header__contacts-phone-row">
+                        <a href="tel:+78432112202" class="header__phone">
+                            <img src="images/phone_call_128.png" alt="Телефон" class="header__contacts-icon">
+                            +7 (843) 211-22-02
+                        </a>
+                        <a href="https://t.me/your_username" target="_blank" class="header__messenger-link" title="Telegram">
+                            <img src="images/telegram.png" alt="Telegram" class="header__contacts-icon">
+                        </a>
+                        <a href="https://max.app/your_username" target="_blank" class="header__messenger-link" title="MAX">
+                            <img src="images/max.png" alt="MAX" class="header__contacts-icon">
+                        </a>
+                    </div>
                     <a href="https://yandex.ru/maps/-/CPR36864" class="header__address">
-                        <img src="images/location-pin.png" alt="Адрес" class="header__contacts-icon">
-                        г. Казань, ул. Фатыха Амирхана 21
+                        <img src="images/location-pin.png" alt="" class="header__contacts-icon">
+                        г. Казань
                     </a>
-                    <a href="mailto:media-mteh@yandex.ru" class="header__email">
-                        <img src="images/email.png" alt="Эл. почта" class="header__contacts-icon">
-                        media-mteh@yandex.ru
+                    <a href="mailto:mrc.ra@yandex.ru" class="header__email">
+                        <img src="images/email.png" alt="" class="header__contacts-icon">
+                        mrc.ra@yandex.ru
                     </a>
                 </div>
-                
+
                 <!-- Кнопки действий -->
                 <div class="header__actions">
                     <!-- Корзина -->
@@ -160,7 +166,7 @@
                 
                 <!-- Прогресс-бар -->
                 <div class="progress-bar">
-                    <div class="progress-bar__step progress-bar__step--active">
+                    <div class="progress-bar__step">
                         <span class="progress-bar__number">1</span>
                         <span class="progress-bar__label">Выберите услуги</span>
                     </div>
@@ -193,8 +199,10 @@
                 <div class="services-grid">
                     <!-- Билборды -->
                     <div class="service-card" data-service-id="outdoor-billboard">
-                        <div class="service-card__icon">🪧</div>
-                        <h3 class="service-card__title">Билборды 3×6</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🪧</div>
+                            <h3 class="service-card__title">Билборды 3×6</h3>
+                        </div>
                         <p class="service-card__description">
                             Размещаем рекламу на стандартных конструкциях в ключевых точках Казани: проспектах, развязках, спальных районах. Высокий охват аудитории — до 100 000 контактов в день.
                         </p>
@@ -211,8 +219,11 @@
 
                     <!-- Digital-экраны -->
                     <div class="service-card" data-service-id="outdoor-digital">
-                        <div class="service-card__icon">📺</div>
-                        <h3 class="service-card__title">Digital-экраны</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">📺</div>
+                            <h3 class="service-card__title">Digital-экраны</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Динамичная реклама на цифровых экранах с частой сменой креативов в центре города и бизнес-кварталах. Привлекает внимание яркой анимацией.
                         </p>
@@ -229,13 +240,16 @@
 
                     <!-- Медиафасады -->
                     <div class="service-card" data-service-id="outdoor-mediafacade">
-                        <div class="service-card__icon">🏢</div>
-                        <h3 class="service-card__title">Медиафасады</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🏢</div>
+                            <h3 class="service-card__title"> Сити‑форматы</h3>
+
+                        </div>
                         <p class="service-card__description">
-                            Размещаем видеоролики и анимации на крупных светодиодных панелях на фасадах зданий Казани. Эффектный визуальный акцент, заметный даже ночью.
+                            Размещаем рекламу на компактных подсвеченных конструкциях малого формата в пешеходных зонах, у остановок общественного транспорта, торговых центров и бизнес‑кварталов Казани.
                         </p>
-                        <div class="service-card__price">от 95 000 руб/месяц</div>
-                        <div class="service-card__reach">Охват: ~200 000 чел./день</div>
+                        <div class="service-card__price">от 30 000 руб/месяц</div>
+                        <div class="service-card__reach">Охват: ~40 000 чел./день</div>
                         <button class="btn btn--primary btn--full" 
                                 data-add-to-cart="outdoor-mediafacade"
                                 data-service-name="Медиафасады"
@@ -261,8 +275,11 @@
                 <div class="services-grid">
                     <!-- Стенды в лифтах ЖК -->
                     <div class="service-card" data-service-id="elevator-stand-residential">
-                        <div class="service-card__icon">🏠</div>
-                        <h3 class="service-card__title">Стенды в лифтах ЖК</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🏠</div>
+                            <h3 class="service-card__title">Стенды в лифтах жилых домов</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещаем статичные плакаты в жилых домах и элитных ЖК Казани. Гарантируем регулярный контакт с целевой аудиторией — жителями домов.
                         </p>
@@ -279,8 +296,11 @@
 
                     <!-- Стенды в лифтах БЦ -->
                     <div class="service-card" data-service-id="elevator-stand-business">
-                        <div class="service-card__icon">🏢</div>
-                        <h3 class="service-card__title">Стенды в лифтах БЦ</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🏢</div>
+                            <h3 class="service-card__title">Стенды в лифтах БЦ</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещение в бизнес-центрах Казани. Охватываем деловую аудиторию, сотрудников офисов и посетителей бизнес-центров.
                         </p>
@@ -297,8 +317,11 @@
 
                     <!-- Мониторы в лифтах -->
                     <div class="service-card" data-service-id="elevator-monitor">
-                        <div class="service-card__icon">📱</div>
-                        <h3 class="service-card__title">Мониторы в лифтах (новые ЖК)</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">📱</div>
+                            <h3 class="service-card__title">Digital-мониторы в лифтах в ЖК</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Показываем короткие видеоролики на экранах в лифтах новостроек. Охватываем аудиторию с высоким доходом.
                         </p>
@@ -329,12 +352,15 @@
                 <div class="services-grid">
                     <!-- Яндекс Директ -->
                     <div class="service-card" data-service-id="digital-yandex">
-                        <div class="service-card__icon">🔍</div>
-                        <h3 class="service-card__title">Яндекс Директ (Поиск, РСЯ)</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🔍</div>
+                            <h3 class="service-card__title">Яндекс Директ (Поиск, РСЯ)</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Настраиваем контекстную и таргетированную рекламу с точным подбором ключевых слов и аудиторий. Привлекаем целевых клиентов.
                         </p>
-                        <div class="service-card__price">от 20 000 руб</div>
+                        <div class="service-card__price">от 25 000 руб</div>
                         <div class="service-card__reach">Охват: по запросу</div>
                         <button class="btn btn--primary btn--full" 
                                 data-add-to-cart="digital-yandex"
@@ -347,8 +373,11 @@
 
                     <!-- SMART TV -->
                     <div class="service-card" data-service-id="digital-smarttv">
-                        <div class="service-card__icon">📺</div>
-                        <h3 class="service-card__title">SMART TV</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">📺</div>
+                            <h3 class="service-card__title">SMART TV</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещаем видеорекламу на подключённых телевизорах с таргетингом по интересам и географии. Охватываем семейную аудиторию.
                         </p>
@@ -365,12 +394,15 @@
 
                     <!-- Яндекс Карты -->
                     <div class="service-card" data-service-id="digital-maps">
-                        <div class="service-card__icon">🗺</div>
-                        <h3 class="service-card__title">Яндекс Карты</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🗺</div>
+                            <h3 class="service-card__title">Яндекс Карты</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Продвигаем компанию в картографическом сервисе: выделяем метку, добавляем акции и фото. Повышаем видимость для пользователей рядом.
                         </p>
-                        <div class="service-card__price">от 20 000 руб</div>
+                        <div class="service-card__price">от 25 000 руб</div>
                         <div class="service-card__reach">Охват: по геолокации</div>
                         <button class="btn btn--primary btn--full" 
                                 data-add-to-cart="digital-maps"
@@ -397,8 +429,11 @@
                 <div class="services-grid">
                     <!-- Видеоролики -->
                     <div class="service-card" data-service-id="video-commercial">
-                        <div class="service-card__icon">🎥</div>
-                        <h3 class="service-card__title">Рекламные видеоролики</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🎥</div>
+                            <h3 class="service-card__title">Рекламные видеоролики</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Создаём креативные ролики для ТВ, радио и digital-каналов с учётом специфики целевой аудитории. Высокое качество съёмки и монтажа.
                         </p>
@@ -415,8 +450,11 @@
 
                     <!-- Аудиоролики -->
                     <div class="service-card" data-service-id="video-audio">
-                        <div class="service-card__icon">🎙</div>
-                        <h3 class="service-card__title">Рекламные аудиоролики</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🎙</div>
+                            <h3 class="service-card__title">Рекламные аудиоролики</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Профессиональная запись и производство аудиороликов для радио и цифровых каналов. Озвучка, музыка, звуковые эффекты.
                         </p>
@@ -433,8 +471,11 @@
 
                     <!-- Представительские фильмы -->
                     <div class="service-card" data-service-id="video-corporate">
-                        <div class="service-card__icon">🏆</div>
-                        <h3 class="service-card__title">Представительские фильмы</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🏆</div>
+                            <h3 class="service-card__title">Представительские фильмы</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Снимаем корпоративные фильмы о компании, её ценностях и достижениях. Используем профессиональное оборудование для создания престижного имиджа.
                         </p>
@@ -465,8 +506,11 @@
                 <div class="services-grid">
                     <!-- Телевидение -->
                     <div class="service-card" data-service-id="media-tv">
-                        <div class="service-card__icon">📺</div>
-                        <h3 class="service-card__title">Телевидение</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">📺</div>
+                            <h3 class="service-card__title">Телевидение</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещаем рекламные ролики на федеральных и региональных каналах с таргетингом на аудиторию Татарстана. Широкий охват и узнаваемость бренда.
                         </p>
@@ -483,8 +527,11 @@
 
                     <!-- Радио -->
                     <div class="service-card" data-service-id="media-radio">
-                        <div class="service-card__icon">📻</div>
-                        <h3 class="service-card__title">Радио</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">📻</div>
+                            <h3 class="service-card__title">Радио</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Запускаем аудиоролики на популярных радиостанциях Казани. Эффективно воздействуем на аудиторию автомобилистов и офисных работников.
                         </p>
@@ -510,25 +557,34 @@
                 </h2>
                 <div class="services-grid">
                     <div class="service-card" data-service-id="metro">
-                        <div class="service-card__icon">🚇</div>
-                        <h3 class="service-card__title">Метро</h3>
-                        <p class="service-card__description">Размещение рекламы в казанском метрополитене: световые короба, постеры на платформах и в вагонах. Высокий охват пассажиропотока.</p>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🚇</div>
+                            <h3 class="service-card__title">Метро</h3>
+
+                        </div>
+                        <p class="service-card__description">Размещение рекламы в казанском метрополитене: световые короба, digital-стойки на платформах, стикеры в вагонах. Высокий охват пассажиропотока.</p>
                         <p class="service-card__price">по запросу</p>
                         <p class="service-card__reach">Охват: ~50 000 чел./день</p>
                         <button class="btn btn--primary" data-add-to-cart="metro" data-service-name="Метро" data-service-price="по запросу" data-service-category="Транспорт">Добавить в расчёт</button>
                     </div>
                     <div class="service-card" data-service-id="bus">
-                        <div class="service-card__icon">🚌</div>
-                        <h3 class="service-card__title">Автобусы</h3>
-                        <p class="service-card__description">Наружная реклама на бортах автобусов, реклама внутри салона. Маршруты по всему городу и пригороду.</p>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🚌</div>
+                            <h3 class="service-card__title">Автобусы</h3>
+
+                        </div>
+                        <p class="service-card__description">Аншлаги и стикеры внутри салонов автобусов. Маршруты по всему городу и пригороду.</p>
                         <p class="service-card__price">по запросу</p>
                         <p class="service-card__reach">Охват: ~30 000 чел./день</p>
                         <button class="btn btn--primary" data-add-to-cart="bus" data-service-name="Автобусы" data-service-price="по запросу" data-service-category="Транспорт">Добавить в расчёт</button>
                     </div>
                     <div class="service-card" data-service-id="tram">
-                        <div class="service-card__icon">🚋</div>
-                        <h3 class="service-card__title">Трамваи/Троллейбусы</h3>
-                        <p class="service-card__description">Размещение рекламы на электротранспорте Казани. Эффективный охват центральных районов города.</p>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🚋</div>
+                            <h3 class="service-card__title">Трамваи/Троллейбусы</h3>
+
+                        </div>
+                        <p class="service-card__description">Размещение рекламы на электротранспорте Казани. Эффективный охват центральных и спальных районов города.</p>
                         <p class="service-card__price">по запросу</p>
                         <p class="service-card__reach">Охват: ~25 000 чел./день</p>
                         <button class="btn btn--primary" data-add-to-cart="tram" data-service-name="Трамваи/Троллейбусы" data-service-price="по запросу" data-service-category="Транспорт">Добавить в расчёт</button>
@@ -549,8 +605,11 @@
                 <div class="services-grid">
                     <!-- Аэропорт -->
                     <div class="service-card" data-service-id="indoor-airport">
-                        <div class="service-card__icon">✈</div>
-                        <h3 class="service-card__title">Аэропорт</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">✈</div>
+                            <h3 class="service-card__title">Аэропорт</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещаем баннеры и видео на экранах в терминале международного аэропорта Казани. Охватываем деловую аудиторию и туристов.
                         </p>
@@ -567,10 +626,13 @@
 
                     <!-- Торговые центры -->
                     <div class="service-card" data-service-id="indoor-mall">
-                        <div class="service-card__icon">🛍</div>
-                        <h3 class="service-card__title">Торговые центры</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🛍</div>
+                            <h3 class="service-card__title">Торговые центры</h3>
+
+                        </div>
                         <p class="service-card__description">
-                            Размещаем рекламу на digital-экранах и стендах в крупных ТЦ Казани. Привлекаем покупателей в местах принятия решений о покупке.
+                           Размещаем рекламу на digital‑экранах и лайтбоксах в крупных ТЦ Казани. Привлекаем покупателей в местах принятия решений о покупке.
                         </p>
                         <div class="service-card__price">по запросу</div>
                         <div class="service-card__reach">Охват: ~100 000 чел./месяц</div>
@@ -585,8 +647,11 @@
 
                     <!-- Кинотеатры -->
                     <div class="service-card" data-service-id="indoor-cinema">
-                        <div class="service-card__icon">🎬</div>
-                        <h3 class="service-card__title">Кинотеатры</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🎬</div>
+                            <h3 class="service-card__title">Кинотеатры</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Показываем ролики перед сеансами и размещаем постеры в фойе. Воздействуем на целевую аудиторию 25–45 лет в момент досуга.
                         </p>
@@ -603,8 +668,11 @@
 
                     <!-- Фитнес-клубы -->
                     <div class="service-card" data-service-id="indoor-fitness">
-                        <div class="service-card__icon">💪</div>
-                        <h3 class="service-card__title">Фитнес-клубы</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">💪</div>
+                            <h3 class="service-card__title">Фитнес-клубы</h3>
+
+                        </div>
                         <p class="service-card__description">
                             Размещаем плакаты и видеоролики в залах и раздевалках фитнес-клубов премиум-класса. Охватываем активную аудиторию.
                         </p>
@@ -621,16 +689,40 @@
 
                     <!-- АЗС -->
                     <div class="service-card" data-service-id="indoor-gas">
-                        <div class="service-card__icon">⛽</div>
-                        <h3 class="service-card__title">АЗС</h3>
+                        <div class="service-card__header">
+                            <div class="service-card__icon">⛽</div>
+                            <h3 class="service-card__title">АЗС</h3>
+
+                        </div>
                         <p class="service-card__description">
-                            Размещаем щиты и лайтбоксы на заправках в черте Казани и на трассах. Привлекаем внимание автомобилистов и дальнобойщиков.
+                            Размещаем видеорекламу на digital-мониторах на заправках в черте Казани и на трассах. Привлекаем внимание автомобилистов и дальнобойщиков.
                         </p>
                         <div class="service-card__price">по запросу</div>
                         <div class="service-card__reach">Охват: ~40 000 чел./месяц</div>
                         <button class="btn btn--primary btn--full" 
                                 data-add-to-cart="indoor-gas"
                                 data-service-name="АЗС"
+                                data-service-price="по запросу"
+                                data-service-category="Внутренняя реклама">
+                            Добавить в расчёт
+                        </button>
+                    </div>
+
+                    <!-- МФЦ -->
+                    <div class="service-card" data-service-id="indoor-mfc">
+                        <div class="service-card__header">
+                            <div class="service-card__icon">🏛️</div>
+                            <h3 class="service-card__title">МФЦ</h3>
+
+                        </div>
+                        <p class="service-card__description">
+                            Размещаем видеоролики на digital‑мониторах в отделениях МФЦ Казани. Охватываем широкую аудиторию: жители города, предприниматели, семьи — все, кто обращается за госуслугами. 
+                        </p>
+                        <div class="service-card__price">по запросу</div>
+                        <div class="service-card__reach">Охват: ~25 000 чел./месяц</div>
+                        <button class="btn btn--primary btn--full" 
+                                data-add-to-cart="indoor-mfc"
+                                data-service-name="МФЦ"
                                 data-service-price="по запросу"
                                 data-service-category="Внутренняя реклама">
                             Добавить в расчёт
@@ -645,22 +737,97 @@
             <div class="services-cta__content">
                 <h2>Медиамикс под ключ</h2>
                 <p>Готовые решения для быстрого старта рекламной кампании</p>
-                <div class="mix-packages-grid">
-                    <div class="mix-package-card">
-                        <div class="mix-package-card__icon">🚀</div>
-                        <h3>Микс "Лёгкий старт"</h3>
-                        <p>Охват района + геотаргетинг</p>
-                        <p class="mix-package-card__price">от 50 000 руб.</p>
+                    <div class="package-card">
+                        <div class="target-visual">
+                            <div class="target-circle"></div>
+                            <div class="target-circle"></div>
+                            <div class="target-circle"></div>
+                        </div>
+
+                        <div class="package-card__header">
+                            <h3 class="package-card__title">Локальный 360°</h3>
+                            <p class="package-card__subtitle">
+                                Комплексное продвижение в выбранной локации:
+                                создадим мощный рекламный контур вокруг вашего
+                                бизнеса.
+                            </p>
+                            <p
+                                style="
+                                    font-weight: 600;
+                                    color: var(--primary-dark);
+                                    margin-bottom: 15px;
+                                "
+                            >
+                                Пакет для тех, кто хочет стать заметным и
+                                узнаваемым!
+                            </p>
+                        </div>
+
+                        <ul class="package-card__features">
+                            <li>
+                                <strong
+                                    >🎯 Точечный охват целевой аудитории</strong
+                                >
+                                Вы платите только за рекламу в нужной локации —
+                                там, где живут и работают ваши клиенты.
+                            </li>
+                            <li>
+                                <strong
+                                    >🔄 Многоканальный охват повышает
+                                    запоминаемость</strong
+                                >
+                                Чем больше точек контакта, тем выше вероятность,
+                                что бренд запомнят и выберут.
+                            </li>
+                            <li>
+                                <strong
+                                    >🔗 Сочетание онлайн‑ и
+                                    офлайн‑каналов</strong
+                                >
+                                <em>Оффлайн</em> (билборд, лифты, листовки) —
+                                работает на узнаваемость и доверие: люди видят
+                                «физическое присутствие» бизнеса в районе.<br />
+                                <em>Онлайн</em> (Яндекс Директ, Карты) —
+                                закрывает потребность в поиске: когда клиент
+                                ищет услугу, он сразу находит вашу компанию.
+                            </li>
+                            <li>
+                                <strong>⏱ Экономия времени и ресурсов</strong>
+                                Не нужно:<br />
+                                — искать разных подрядчиков для билбордов,
+                                лифтовой рекламы, листовок;<br />
+                                — настраивать Яндекс Директ самостоятельно или
+                                нанимать специалиста;<br />
+                                — контролировать несколько кампаний;<br />
+                                — искать дизайнеров, если у вас нет
+                                креативов.<br />
+                                <em
+                                    >Мы всё берём на себя — вы получаете «под
+                                    ключ» готовую стратегию и ее реализацию.</em
+                                >
+                            </li>
+                            <li>
+                                <strong
+                                    >📈 Быстрый старт и измеримый
+                                    результат</strong
+                                >
+                                Запуск кампании занимает 1–2 недели.
+                                Отслеживание эффективности через
+                                онлайн‑конверсии (звонки, заявки, переходы на
+                                сайт), в оффлайн — промокоды, QR-коды,
+                                уникальные номера телефонов.
+                            </li>
+                            <li>
+                                <strong>💰 Экономия бюджета</strong>
+                                Пакет дешевле, чем заказывать каждый канал
+                                отдельно. Дополнительная скидка в зависимости от
+                                количества площадок, формата и периода
+                                размещения.
+                            </li>
+                        </ul>
+
                         <a href="packages.html" class="btn btn--primary">Узнать подробнее</a>
                     </div>
-                    <div class="mix-package-card">
-                        <div class="mix-package-card__icon">🎯</div>
-                        <h3>Микс "Кастомный подход"</h3>
-                        <p>Индивидуальная стратегия продвижения</p>
-                        <p class="mix-package-card__price">от 200 000 руб.</p>
-                        <a href="packages.html" class="btn btn--primary">Узнать подробнее</a>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -694,7 +861,7 @@
                 </div>
                 <div class="footer__contacts">
                     <a href="tel:+78432112202">+7 (843) 211-22-02</a>
-                    <a href="mailto:media-mteh@yandex.ru">media-mteh@yandex.ru</a>
+                    <a href="mailto:mrc.ra@yandex.ru">mrc.ra@yandex.ru</a>
                 </div>
             </div>
             <div class="footer__copyright">
@@ -730,17 +897,29 @@
                 </div>
                 
                 <div class="form__group">
-                    <label for="cartEmail">E-mail</label>
-                    <input type="email" id="cartEmail" name="email" placeholder="Куда отправить ответ">
+                    <label for="cartEmail">Канал коммуникации</label>
+                    <input type="text" id="cartEmail" name="email" placeholder="Куда отправить ответ">
                 </div>
                 
-                <!-- НОВЫЕ ПОЛЯ ПО ТЗ -->
                 <div class="form__group">
-                    <label for="cartBudget">Примерный бюджет</label>
-                    <input type="range" id="cartBudget" name="budget" min="50000" max="1000000" step="50000" value="50000">
-                    <div class="range-value">от <span id="budgetValue">50 000</span> руб.</div>
-                    <p class="form__hint">💡 Рекомендованный бюджет для старта: от 80 000 руб.</p>
-                </div>
+                        <label for="cartBudgetSelect">Примерный бюджет</label>
+                        <select id="cartBudgetSelect" name="budget">
+                            <option value="">Не выбрано</option>
+                            <option value="50000-100000">
+                                50 000 - 100 000 руб
+                            </option>
+                            <option value="100000-300000">
+                                100 000 - 300 000 руб
+                            </option>
+                            <option value="300000-500000">
+                                300 000 - 500 000 руб
+                            </option>
+                            <option value="500000+">от 500 000 руб</option>
+                            <option value="Свой вариант">
+                                Свой вариант (укажу в комментарии)
+                            </option>
+                        </select>
+                    </div>
                 
                 <div class="form__group">
                     <label for="cartPeriod">Сроки кампании</label>
@@ -749,21 +928,20 @@
                         <span>—</span>
                         <input type="text" id="cartPeriodEnd" name="period_end" placeholder="По (дд.мм.гггг)" class="datepicker">
                     </div>
-                    <p class="form__hint">💡 Оптимальный срок кампании: 3 месяца</p>
+                    <p class="form__hint">💡 Минимальный срок кампании: 15 дней</p>
                 </div>
                 
                 <div class="form__group">
-                    <label for="cartAudience">Целевая аудитория</label>
-                    <select id="cartAudience" name="audience">
-                        <option value="">Выберите...</option>
-                        <option value="business">Собственники бизнеса</option>
-                        <option value="marketers">Маркетологи</option>
-                        <option value="consumers">Конечные потребители</option>
-                        <option value="drivers">Автомобилисты</option>
-                        <option value="families">Семьи с детьми</option>
-                        <option value="youth">Молодёжь 18-35</option>
-                    </select>
-                </div>
+                        <label for="cartParams"
+                            >Параметры рекламной кампании</label
+                        >
+                        <textarea
+                            id="cartParams"
+                            name="params"
+                            placeholder="Укажите хронометраж ролика, формат печати или другие данные"
+                            class="form__input-subtle"
+                        ></textarea>
+                    </div>
                 
                 <div class="form__group">
                     <label for="cartComment">Комментарий</label>
