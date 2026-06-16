@@ -86,6 +86,26 @@ function initMobileMenu() {
 }
 
 /* =====================================================
+ТОЧКИ НАВИГАЦИИ ПОРТФОЛИО (БЕЗ ПОДСВЕТКИ)
+===================================================== */
+function initPortfolioDots() {
+    const dotsContainer = document.getElementById('portfolioDots');
+    const items = document.querySelectorAll('.slider-card.portfolio-item');
+    
+    if (!dotsContainer || !items.length) return;
+    
+    // Просто создаём точки без какой-либо логики подсветки
+    items.forEach(() => {
+        const dot = document.createElement('div');
+        dot.classList.add('portfolio-dot');
+        dotsContainer.appendChild(dot);
+    });
+}
+
+// Вызов после загрузки DOM
+document.addEventListener('DOMContentLoaded', initPortfolioDots);
+
+/* =====================================================
 МОДАЛЬНЫЕ ОКНА
 ===================================================== */
 function initModals() {
@@ -111,6 +131,7 @@ function initModals() {
             if (typeof renderCart === 'function') {
                 renderCart();
             }
+            updateLocationFieldVisibility();
         });
     }
     
@@ -214,6 +235,7 @@ function addToCart(service) {
     cart.push(service);
     saveCart();
     updateCartCount();
+    updateLocationFieldVisibility();
     
     const card = document.querySelector(`[data-service-id="${service.id}"]`);
     if (card) {
@@ -229,6 +251,7 @@ function removeFromCart(id) {
     saveCart();
     updateCartCount();
     renderCart();
+    updateLocationFieldVisibility();
     showToast('🗑️ Услуга удалена из корзины', 'info');
 }
 
@@ -258,6 +281,8 @@ function renderCart() {
     const cartItems = document.getElementById('cartItems');
     if (!cartItems) return;
     
+    updateLocationFieldVisibility();
+
     if (cart.length === 0) {
         cartItems.innerHTML = `
             <div class="cart-items__empty">
@@ -274,7 +299,6 @@ function renderCart() {
         <div class="cart-item" data-cart-id="${item.id}">
             <div class="cart-item__info">
                 <h4>${item.name}</h4>
-                <p class="cart-item__category">${item.category}</p>
                 <p class="cart-item__price">${item.price}</p>
             </div>
             <button class="cart-item__remove remove-btn" data-id="${item.id}">
@@ -288,6 +312,42 @@ function renderCart() {
             removeFromCart(btn.getAttribute('data-id'));
         });
     });
+}
+
+/* =====================================================
+ПОКАЗ ПОЛЯ "ВЫБОР ЛОКАЦИИ" В КОРЗИНЕ
+===================================================== */
+function updateLocationFieldVisibility() {
+    const locationField = document.getElementById('locationFieldWrapper');
+    if (!locationField) return;
+    
+    // Категории услуг, для которых нужна локация
+    const locationCategories = [
+        'Наружная реклама',
+        'Реклама в лифтах',
+        'Внутренняя реклама'
+    ];
+    
+    // Проверяем корзину: есть ли услуги из нужных категорий или подходящие по названию
+    const needsLocation = cart.some(item => {
+        // Проверка по категории
+        if (locationCategories.includes(item.category)) return true;
+        
+        // Дополнительная проверка по названию (на случай, если категория не указана)
+        const name = (item.name || '').toLowerCase();
+        const keywords = [
+            'билборд', 'лифт', 'наружн', 'внутренн', 'экран', 
+            'медиафасад', 'стенд', 'монитор', 'аэропорт', 
+            'торгов', 'кинотеатр', 'фитнес', 'азс', 'мфц'
+        ];
+        return keywords.some(kw => name.includes(kw));
+    });
+    
+    if (needsLocation) {
+        locationField.classList.add('visible');
+    } else {
+        locationField.classList.remove('visible');
+    }
 }
 
 async function handleCartSubmit(e) {
@@ -724,20 +784,28 @@ function initBudgetSlider() {
 }
 
 /* =====================================================
-ДОПОЛНЕНИЯ К ПАКЕТАМ
+ДОПОЛНЕНИЯ К ПАКЕТАМ (с ценой "от ...")
 ===================================================== */
 function initPackageAddons() {
     const addonCheckboxes = document.querySelectorAll('.addon-checkbox input[type="checkbox"]');
     addonCheckboxes.forEach(checkbox => {
         checkbox.addEventListener('change', () => {
             const addonName = checkbox.getAttribute('data-addon-name');
-            const addonPrice = checkbox.getAttribute('data-addon-price');
+            const addonPrice = parseInt(checkbox.getAttribute('data-addon-price')) || 0;
+            
+            // Формируем цену с "от"
+            let priceText;
+            if (addonPrice > 0) {
+                priceText = `от ${addonPrice.toLocaleString('ru-RU')} руб.`;
+            } else {
+                priceText = 'по запросу';
+            }
             
             if (checkbox.checked) {
                 addToCart({
                     id: checkbox.getAttribute('data-addon-id'),
                     name: addonName,
-                    price: addonPrice > 0 ? `+${parseInt(addonPrice).toLocaleString('ru-RU')} руб.` : 'по запросу',
+                    price: priceText,
                     category: 'Дополнение к пакету'
                 });
                 checkbox.closest('.addon-checkbox').classList.add('highlight');
@@ -750,24 +818,19 @@ function initPackageAddons() {
         });
     });
 }
-
 /* =====================================================
 ВЫБОР ПАКЕТА
+===================================================== */
+/* =====================================================
+ВЫБОР ПАКЕТА (пакет НЕ добавляется в корзину — только открывает форму)
 ===================================================== */
 function initPackageSelection() {
     const packageButtons = document.querySelectorAll('.package-select-btn');
     packageButtons.forEach(btn => {
         btn.addEventListener('click', () => {
             const packageName = btn.getAttribute('data-package-name');
-            const packagePrice = btn.getAttribute('data-package-price');
             
-            addToCart({
-                id: btn.getAttribute('data-package-id'),
-                name: `Пакет: ${packageName}`,
-                price: `от ${parseInt(packagePrice).toLocaleString('ru-RU')} руб.`,
-                category: 'Микс-пакет'
-            });
-            
+            // Пакет НЕ добавляем в корзину — только открываем модалку для оформления
             const cartModal = document.getElementById('cartModal');
             if (cartModal) {
                 cartModal.classList.add('active');
@@ -775,7 +838,7 @@ function initPackageSelection() {
                 renderCart();
             }
             
-            showToast(`✅ Пакет "${packageName}" добавлен в расчёт`, 'success');
+            showToast(`📋 Откройте корзину, чтобы оформить заявку по пакету "${packageName}"`, 'info');
         });
     });
 }
