@@ -40,6 +40,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initPackageAddons();
     initPackageSelection();
     initCustomCalcForm();
+    initPortfolioTicker();
+    initClientsTicker();   // ← ДОБАВИТЬ ЭТУ СТРОКУ
 });
 
 /* =====================================================
@@ -85,25 +87,6 @@ function initMobileMenu() {
     });
 }
 
-/* =====================================================
-ТОЧКИ НАВИГАЦИИ ПОРТФОЛИО (БЕЗ ПОДСВЕТКИ)
-===================================================== */
-function initPortfolioDots() {
-    const dotsContainer = document.getElementById('portfolioDots');
-    const items = document.querySelectorAll('.slider-card.portfolio-item');
-    
-    if (!dotsContainer || !items.length) return;
-    
-    // Просто создаём точки без какой-либо логики подсветки
-    items.forEach(() => {
-        const dot = document.createElement('div');
-        dot.classList.add('portfolio-dot');
-        dotsContainer.appendChild(dot);
-    });
-}
-
-// Вызов после загрузки DOM
-document.addEventListener('DOMContentLoaded', initPortfolioDots);
 
 /* =====================================================
 МОДАЛЬНЫЕ ОКНА
@@ -900,5 +883,550 @@ function initCustomCalcForm() {
         });
     }
 }
+// ============================================
+// АВТОМАТИЧЕСКАЯ ПОДСВЕТКА КНОПОК УСЛУГ
+// ============================================
+(function() {
+    function initHeroAutoHighlight() {
+        const featureItems = document.querySelectorAll('.hero__feature-item');
+        if (featureItems.length === 0) return;
+        
+        let currentIndex = 0;
+        let intervalId = null;
+        const HIGHLIGHT_DURATION = 2000; // 2 секунды на каждую кнопку
+        
+        // Функция подсветки следующей кнопки
+        function highlightNext() {
+            // Убираем active со всех
+            featureItems.forEach(item => item.classList.remove('active'));
+            
+            // Добавляем active к текущей
+            featureItems[currentIndex].classList.add('active');
+            
+            // Переходим к следующей (циклически)
+            currentIndex = (currentIndex + 1) % featureItems.length;
+        }
+        
+        // Запуск автоматической смены
+        function startAutoHighlight() {
+            if (intervalId) return; // уже запущено
+            highlightNext(); // сразу подсветить первую
+            intervalId = setInterval(highlightNext, HIGHLIGHT_DURATION);
+        }
+        
+        // Остановка
+        function stopAutoHighlight() {
+            if (intervalId) {
+                clearInterval(intervalId);
+                intervalId = null;
+            }
+        }
+        
+        // Запускаем сразу
+        startAutoHighlight();
+        
+        // Опционально: пауза при наведении мыши на блок с кнопками
+        const wrapper = document.querySelector('.hero__features-wrapper');
+        if (wrapper) {
+            wrapper.addEventListener('mouseenter', stopAutoHighlight);
+            wrapper.addEventListener('mouseleave', startAutoHighlight);
+        }
+    }
+    
+    // Запуск после загрузки DOM
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initHeroAutoHighlight);
+    } else {
+        initHeroAutoHighlight();
+    }
+})();
+
+// Плавная прокрутка к карточке пакета - вся секция видна
+document.addEventListener('DOMContentLoaded', function() {
+    const bonusLink = document.querySelector('.ripples-info__bonus-link');
+    
+    if (bonusLink) {
+        bonusLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Находим карточку пакета (родительский элемент с чекбоксами)
+            const packageCard = document.querySelector('.package-card');
+            
+            if (packageCard) {
+                // Получаем высоту шапки
+                const header = document.querySelector('.header');
+                const headerHeight = header ? header.offsetHeight : 80;
+                
+                // Вычисляем позицию - прокручиваем к ВЕРХУ карточки
+                const elementPosition = packageCard.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerHeight - 10;
+                
+                // Плавная прокрутка
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+                
+                // Подсветка секции бонусов
+                const bonusSection = document.getElementById('bonus-section');
+                if (bonusSection) {
+                    bonusSection.style.background = 'rgba(255, 215, 0, 0.3)';
+                    bonusSection.style.borderRadius = '10px';
+                    bonusSection.style.padding = '20px';
+                    bonusSection.style.transition = 'all 0.5s ease';
+                    bonusSection.style.boxShadow = '0 0 30px rgba(255, 215, 0, 0.5)';
+                    
+                    // Убираем подсветку через 3 секунды
+                    setTimeout(function() {
+                        bonusSection.style.background = '';
+                        bonusSection.style.padding = '';
+                        bonusSection.style.boxShadow = '';
+                    }, 3000);
+                }
+            }
+        });
+    }
+});
+
+/* =====================================================
+ПРОКРУТКА К КАТЕГОРИИ УСЛУГ ПРИ ПЕРЕХОДЕ С ДРУГИХ СТРАНИЦ
+===================================================== */
+function scrollToServiceCategory() {
+    // Проверяем наличие хэша в URL
+    if (window.location.hash) {
+        const hash = window.location.hash;
+        const target = document.querySelector(hash);
+        
+        if (target && target.classList.contains('services-category')) {
+            // Ждём загрузки страницы
+            setTimeout(() => {
+                const header = document.querySelector('.header');
+                const headerHeight = header ? header.offsetHeight : 80;
+                const targetPosition = target.offsetTop - headerHeight - 20;
+                
+                // Плавная прокрутка
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+                
+                // Подсветка секции
+                target.style.transition = 'all 0.5s ease';
+                target.style.background = 'rgba(201, 1, 1, 0.05)';
+                target.style.borderRadius = '10px';
+                target.style.boxShadow = '0 0 30px rgba(201, 1, 1, 0.2)';
+                
+                // Убираем подсветку через 3 секунды
+                setTimeout(() => {
+                    target.style.background = '';
+                    target.style.boxShadow = '';
+                }, 3000);
+                
+                console.log(`✅ Прокрутка к секции: ${hash}`);
+            }, 300);
+        }
+    }
+}
+
+// Вызываем при загрузке страницы
+document.addEventListener('DOMContentLoaded', scrollToServiceCategory);
+
+// Также обрабатываем изменение хэша (если пользователь кликает по якорям на той же странице)
+window.addEventListener('hashchange', scrollToServiceCategory);
+
+
+/* =====================================================
+МУЛЬТИСЕЛЕКТ ДЛЯ ВЫБОРА НЕСКОЛЬКИХ РАЙОНОВ
+===================================================== */
+function initMultiSelects() {
+    const multiSelects = document.querySelectorAll('.multi-select');
+    
+    multiSelects.forEach(select => {
+        const trigger = select.querySelector('.multi-select__trigger');
+        const dropdown = select.querySelector('.multi-select__dropdown');
+        const checkboxes = select.querySelectorAll('input[type="checkbox"]');
+        const hiddenInput = select.querySelector('input[type="hidden"]');
+        const placeholder = select.querySelector('.multi-select__placeholder');
+        
+        // Открытие/закрытие dropdown
+        trigger.addEventListener('click', (e) => {
+            e.stopPropagation();
+            // Закрываем все остальные мультиселекты
+            document.querySelectorAll('.multi-select').forEach(s => {
+                if (s !== select) s.classList.remove('active');
+            });
+            select.classList.toggle('active');
+        });
+        
+        // Обработка выбора чекбоксов
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', () => {
+                updateMultiSelectDisplay(select);
+            });
+        });
+        
+        // Закрытие при клике вне
+        document.addEventListener('click', (e) => {
+            if (!select.contains(e.target)) {
+                select.classList.remove('active');
+            }
+        });
+    });
+}
+
+function updateMultiSelectDisplay(select) {
+    const checkboxes = select.querySelectorAll('input[type="checkbox"]');
+    const hiddenInput = select.querySelector('input[type="hidden"]');
+    const trigger = select.querySelector('.multi-select__trigger');
+    
+    const selected = [];
+    checkboxes.forEach(cb => {
+        if (cb.checked) {
+            selected.push(cb.value);
+        }
+    });
+    
+    // Обновляем скрытое поле (значения через запятую)
+    if (hiddenInput) {
+        hiddenInput.value = selected.join(', ');
+    }
+    
+    // Обновляем отображение в триггере
+    const existingTags = trigger.querySelector('.multi-select__selected');
+    const placeholder = trigger.querySelector('.multi-select__placeholder');
+    
+    if (selected.length === 0) {
+        if (existingTags) existingTags.remove();
+        if (placeholder) placeholder.style.display = 'block';
+    } else {
+        if (placeholder) placeholder.style.display = 'none';
+        
+        let tagsContainer = trigger.querySelector('.multi-select__selected');
+        if (!tagsContainer) {
+            tagsContainer = document.createElement('div');
+            tagsContainer.className = 'multi-select__selected';
+            trigger.insertBefore(tagsContainer, trigger.querySelector('.multi-select__arrow'));
+        }
+        
+        tagsContainer.innerHTML = selected.map(value => {
+            // Находим текст для значения
+            const checkbox = Array.from(checkboxes).find(cb => cb.value === value);
+            const text = checkbox ? checkbox.nextElementSibling.textContent : value;
+            return `
+                <span class="multi-select__tag">
+                    ${text}
+                    <span class="multi-select__tag-remove" data-value="${value}">×</span>
+                </span>
+            `;
+        }).join('');
+        
+        // Обработчики для крестиков
+        tagsContainer.querySelectorAll('.multi-select__tag-remove').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const value = btn.getAttribute('data-value');
+                const checkbox = Array.from(checkboxes).find(cb => cb.value === value);
+                if (checkbox) {
+                    checkbox.checked = false;
+                    updateMultiSelectDisplay(select);
+                }
+            });
+        });
+    }
+}
+
+document.addEventListener('DOMContentLoaded', initMultiSelects);
+
+/* =====================================================
+БЕГУЩАЯ ЛЕНТА ПОРТФОЛИО (С СТРЕЛКАМИ, ТОЧКАМИ И ЗАКОЛЬЦОВКОЙ)
+===================================================== */
+function initPortfolioTicker() {
+    const ticker = document.querySelector('.portfolio-ticker');
+    const track = ticker?.querySelector('.portfolio-ticker__track');
+    const prevBtn = ticker?.querySelector('.portfolio-ticker__btn--prev');
+    const nextBtn = ticker?.querySelector('.portfolio-ticker__btn--next');
+    const dotsContainer = document.getElementById('portfolioDots');
+
+    if (!ticker || !track || !track.children.length) return;
+
+    // 1. Дублируем карточки для бесшовной закольцовки
+    const originalCards = Array.from(track.children);
+    const originalCount = originalCards.length;
+    originalCards.forEach(card => {
+        const clone = card.cloneNode(true);
+        track.appendChild(clone);
+    });
+
+    // 2. Вычисляем шаг прокрутки (ширина карточки + gap)
+    const cardWidth = originalCards[0]?.offsetWidth || 350;
+    const gap = 30;
+    const step = cardWidth + gap;
+
+    let position = 0;
+    let isPaused = false;
+    let animationId;
+    const speed = 2; // пикселей за кадр
+
+    // 3. Создаём точки навигации (по числу оригинальных карточек)
+    if (dotsContainer) {
+        dotsContainer.innerHTML = ''; // очищаем старые точки
+        for (let i = 0; i < originalCount; i++) {
+            const dot = document.createElement('div');
+            dot.classList.add('portfolio-dot');
+            if (i === 0) dot.classList.add('active');
+            dot.setAttribute('data-index', i);
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+        }
+    }
+
+    const dots = dotsContainer ? dotsContainer.querySelectorAll('.portfolio-dot') : [];
+
+    // Получение текущего индекса слайда по позиции
+    function getCurrentIndex() {
+        const originalWidth = track.scrollWidth / 2;
+        let currentOffset = Math.abs(position) % originalWidth;
+        return Math.round(currentOffset / step) % originalCount;
+    }
+
+    // Обновление активной точки
+    function updateActiveDot() {
+        const idx = getCurrentIndex();
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === idx);
+        });
+    }
+
+    // Прокрутка к конкретному слайду (по клику на точку)
+    function goToSlide(index) {
+        isPaused = true;
+        track.style.transition = 'transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+
+        position = -(index * step);
+
+        // Нормализация, чтобы не уходить за пределы
+        const originalWidth = track.scrollWidth / 2;
+        if (position > 0) position -= originalWidth;
+        if (position < -originalWidth) position += originalWidth;
+
+        track.style.transform = `translateX(${position}px)`;
+
+        // Обновляем точки
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+
+        // НЕ возобновляем автопрокрутку автоматически!
+        // Она запустится только при hover на track и последующем mouseleave
+        setTimeout(() => {
+            track.style.transition = '';
+        }, 550);
+    }
+
+    // 4. Основной цикл автопрокрутки
+    function animate() {
+        if (!isPaused) {
+            position -= speed;
+            const originalWidth = track.scrollWidth / 2;
+
+            if (position <= -originalWidth) {
+                position += originalWidth;
+            }
+
+            track.style.transform = `translateX(${position}px)`;
+            updateActiveDot();
+        }
+        animationId = requestAnimationFrame(animate);
+    }
+
+    animate();
+
+    // 5. Обработчики кликов по стрелкам
+    function scrollToDirection(direction) {
+        isPaused = true;
+        track.style.transition = 'transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+
+        let currentIndex = getCurrentIndex();
+
+        if (direction === 'next') {
+            currentIndex = (currentIndex + 1) % originalCount;
+        } else {
+            currentIndex = (currentIndex - 1 + originalCount) % originalCount;
+        }
+
+        position = -(currentIndex * step);
+        track.style.transform = `translateX(${position}px)`;
+
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+
+        // НЕ возобновляем автоматически после клика
+        setTimeout(() => {
+            track.style.transition = '';
+        }, 550);
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', () => scrollToDirection('prev'));
+    if (nextBtn) nextBtn.addEventListener('click', () => scrollToDirection('next'));
+
+    // 6. ЛОГИКА ПАУЗЫ
+    // На стрелках: пауза при hover, НО НЕ возобновляем при mouseleave
+    [prevBtn, nextBtn].filter(Boolean).forEach(el => {
+        el.addEventListener('mouseenter', () => { isPaused = true; });
+        // Специально НЕ добавляем mouseleave — анимация остаётся остановленной
+    });
+
+    // На точках: пауза при hover, НЕ возобновляем при mouseleave
+    dots.forEach(dot => {
+        dot.addEventListener('mouseenter', () => { isPaused = true; });
+    });
+
+    // На самом треке: пауза при hover, ВОЗОБНОВЛЕНИЕ при mouseleave
+    track.addEventListener('mouseenter', () => { isPaused = true; });
+    track.addEventListener('mouseleave', () => { isPaused = false; });
+
+    // Остановка анимации при уходе со страницы
+    window.addEventListener('beforeunload', () => {
+        if (animationId) cancelAnimationFrame(animationId);
+    });
+
+    console.log('✅ Бегущая лента портфолио инициализирована');
+}
+
+/* =====================================================
+БЕГУЩАЯ ЛЕНТА КЛИЕНТОВ (С СТРЕЛКАМИ И ЗАКОЛЬЦОВКОЙ)
+===================================================== */
+function initClientsTicker() {
+    const ticker = document.querySelector('.clients-ticker');
+    const track = ticker?.querySelector('.clients-ticker__track');
+    const prevBtn = ticker?.querySelector('.clients-ticker__btn--prev');
+    const nextBtn = ticker?.querySelector('.clients-ticker__btn--next');
+
+    if (!ticker || !track || !track.children.length) return;
+
+    // 1. Дублируем логотипы для бесшовной закольцовки
+    const originalLogos = Array.from(track.children);
+    originalLogos.forEach(logo => {
+        const clone = logo.cloneNode(true);
+        track.appendChild(clone);
+    });
+
+    // 2. Вычисляем шаг прокрутки (ширина логотипа + gap)
+    const logoWidth = originalLogos[0]?.offsetWidth || 150;
+    const gap = 60;
+    const step = logoWidth + gap;
+
+    let position = 0;
+    let isPaused = false;
+    let animationId;
+    const speed = 1.5; // пикселей за кадр
+
+    // 3. Основной цикл автопрокрутки
+    function animate() {
+        if (!isPaused) {
+            position -= speed;
+            const originalWidth = track.scrollWidth / 2;
+
+            if (position <= -originalWidth) {
+                position += originalWidth;
+            }
+
+            track.style.transform = `translateX(${position}px)`;
+        }
+        animationId = requestAnimationFrame(animate);
+    }
+
+    animate();
+
+    // 4. Обработчики кликов по стрелкам
+    function scrollToDirection(direction) {
+        isPaused = true;
+        track.style.transition = 'transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+
+        if (direction === 'next') {
+            position -= step;
+        } else {
+            position += step;
+        }
+
+        // Нормализация позиции
+        const originalWidth = track.scrollWidth / 2;
+        if (position > 0) position -= originalWidth;
+        if (position < -originalWidth) position += originalWidth;
+
+        track.style.transform = `translateX(${position}px)`;
+
+        setTimeout(() => {
+            track.style.transition = '';
+            // НЕ возобновляем автоматически — только при hover на трек
+        }, 550);
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', () => scrollToDirection('prev'));
+    if (nextBtn) nextBtn.addEventListener('click', () => scrollToDirection('next'));
+
+    // 5. ЛОГИКА ПАУЗЫ (как в портфолио)
+    // На стрелках: пауза при hover, НЕ возобновляем при mouseleave
+    [prevBtn, nextBtn].filter(Boolean).forEach(el => {
+        el.addEventListener('mouseenter', () => { isPaused = true; });
+    });
+
+    // На самом треке: пауза при hover, ВОЗОБНОВЛЕНИЕ при mouseleave
+    track.addEventListener('mouseenter', () => { isPaused = true; });
+    track.addEventListener('mouseleave', () => { isPaused = false; });
+
+    // Остановка анимации при уходе со страницы
+    window.addEventListener('beforeunload', () => {
+        if (animationId) cancelAnimationFrame(animationId);
+    });
+
+    console.log('✅ Бегущая лента клиентов инициализирована');
+}
+
+/* =====================================================
+ФУТЕР - ВЫПАДАЮЩЕЕ МЕНЮ НА МОБИЛЬНЫХ
+===================================================== */
+function initFooterDropdown() {
+    const footerDropdowns = document.querySelectorAll('.footer__menu-item--dropdown');
+    
+    if (footerDropdowns.length === 0) return;
+    
+    footerDropdowns.forEach(dropdown => {
+        const trigger = dropdown.querySelector('.footer__menu-link');
+        
+        trigger.addEventListener('click', (e) => {
+            // Работает только на мобильных (ширина <= 768px)
+            if (window.innerWidth <= 768) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                // Закрываем другие dropdown в футере
+                footerDropdowns.forEach(other => {
+                    if (other !== dropdown) {
+                        other.classList.remove('active');
+                    }
+                });
+                
+                // Переключаем текущий
+                dropdown.classList.toggle('active');
+            }
+        });
+    });
+    
+    // Закрытие при клике вне футера
+    document.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) {
+            const footer = document.querySelector('.footer');
+            if (footer && !footer.contains(e.target)) {
+                footerDropdowns.forEach(dropdown => {
+                    dropdown.classList.remove('active');
+                });
+            }
+        }
+    });
+    
+    console.log('✅ Footer dropdown инициализирован');
+}
+
+// Вызываем при загрузке DOM
+document.addEventListener('DOMContentLoaded', initFooterDropdown);
+
 
 console.log('✅ Все скрипты инициализированы');
